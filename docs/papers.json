@@ -17026,5 +17026,243 @@
     ],
     "summary": "HindAudit separates simulator and case-text hindsight channels on 27,489 MIMIC-IV emergency admissions; finds the largest measured effect in retrospective case summaries, while registered simulator tests show little diagnosis-access effect, with the case-text gap bounded by reconstructed presentation-time history.",
     "featured": false
+  },
+  {
+    "title": "BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents",
+    "year": 2026,
+    "domain": "Pathology",
+    "modality": [
+      "WSI"
+    ],
+    "task": [
+      "diagnosis",
+      "visual question answering",
+      "region navigation"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.33935",
+    "code_url": "https://github.com/bryanwong17/BayesPath",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "whole-slide image",
+      "Bayesian reasoning",
+      "uncertainty",
+      "evidence reliability"
+    ],
+    "summary": "Training-free WSI agent updates diagnostic beliefs using reliability-aware observations that discount correlated evidence, guiding where to inspect and when to stop; evaluated on five MultiPathQA tasks, including a comparison with LLM aggregation using identical observations.",
+    "featured": false
+  },
+  {
+    "title": "LesionAgent: Training-Free Agentic Tumor Tracking and Response Assessment in Longitudinal CT",
+    "year": 2026,
+    "domain": "Radiology",
+    "modality": [
+      "CT"
+    ],
+    "task": [
+      "tumor tracking",
+      "measurement",
+      "treatment response assessment"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.27876",
+    "code_url": "https://github.com/MIC-DKFZ/LesionAgent",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "longitudinal imaging",
+      "oncology",
+      "3D imaging",
+      "guideline engine"
+    ],
+    "summary": "Orchestrates frozen 3D imaging tools, maintains a cross-visit lesion registry, verifies tool outputs, and delegates measurements and response rules to a deterministic guideline engine; evaluated on four public longitudinal CT datasets and 23 clinical follow-ups, with matched-model harness comparisons.",
+    "featured": false
+  },
+  {
+    "title": "MISeg-Agent: A Human-in-the-Loop Agentic Framework for Error Diagnosis and Executable Prompt Review in 3D Medical Image Segmentation",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "CT"
+    ],
+    "task": [
+      "segmentation",
+      "error diagnosis",
+      "prompt refinement"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.29741",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "human-in-the-loop",
+      "3D imaging",
+      "error correction",
+      "interactive segmentation"
+    ],
+    "summary": "Selects a pretrained segmenter, identifies suspected missing or excess foreground, and tests corrective point prompts with an interactive model; users review proposed corrections before application, and subsequent error diagnosis adapts to the updated mask in CT evaluations.",
+    "featured": false
+  },
+  {
+    "title": "Medical Image Segmentation Is Now Just Another Coding Task",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "segmentation",
+      "model development",
+      "mask refinement"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.31673",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "coding agents",
+      "quality estimation",
+      "oracle feedback",
+      "segmentation"
+    ],
+    "summary": "Evaluates four coding agents building CPU segmenters from labeled data across 13 tasks and four modalities, then repairing predicted masks; distinguishes gains from visual self-inspection from stronger gains under oracle feedback that supplies true Dice scores.",
+    "featured": false
+  },
+  {
+    "title": "EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents",
+    "year": 2026,
+    "domain": "Workflow Simulation",
+    "modality": [
+      "CXR"
+    ],
+    "task": [
+      "skill learning",
+      "experience retrieval",
+      "visual reasoning"
+    ],
+    "agent_type": [
+      "tool-using",
+      "RAG"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.33909",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "self-evolving",
+      "RAG",
+      "skill library",
+      "evidence grounding"
+    ],
+    "summary": "Distills successful and failed medical-agent dialogues into conditional workflows, requiring source-grounded review and execution validation before skill-library updates; evaluates accuracy, tool calls, and transfer across four chest X-ray benchmarks and seven foundation models.",
+    "featured": false
+  },
+  {
+    "title": "EATS: Scaling Tool-Use Experience for Medical Reasoning Agents",
+    "year": 2026,
+    "domain": "Workflow Simulation",
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "tool selection",
+      "experience retrieval",
+      "visual question answering",
+      "report generation"
+    ],
+    "agent_type": [
+      "tool-using",
+      "RAG"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.33897",
+    "code_url": "https://github.com/Limingyuan001/EATS",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "RAG",
+      "memory",
+      "tool learning",
+      "test-time experience"
+    ],
+    "summary": "Retrieves past queries, tool choices, arguments, and self-evaluated feedback to guide new medical tool selections without ground-truth supervision for memory construction; evaluated on ChestAgentBench, CheXbench, MIMIC-CXR, and SLAKE-VQA across three multimodal LLMs.",
+    "featured": false
+  },
+  {
+    "title": "MedSkill-E²: Evaluating and Evolving Skills for Medical Agents",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": null,
+    "task": [
+      "skill-use evaluation",
+      "skill evolution"
+    ],
+    "agent_type": null,
+    "paper_url": "https://arxiv.org/abs/2611.34250",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "benchmark",
+      "self-evolving",
+      "skill underuse",
+      "harness comparison"
+    ],
+    "summary": "Introduces EBU-Bench across 12 medical task groups to compare autonomous skill use with explicitly guided application of the same skill; EBU-Evolve distills paired execution feedback into revised instructions, with evaluation on unseen tasks within a skill and transfer across models and harnesses.",
+    "featured": false
+  },
+  {
+    "title": "MedHarness: A Unified Budgeted Runtime for Reliable Medical Imaging Agents",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "verification",
+      "answer repair",
+      "abstention"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.23501",
+    "code_url": "https://anonymous.4open.science/r/MedHarness-paper-release-A7F3/",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "safety",
+      "reliability",
+      "abstention",
+      "verification budget"
+    ],
+    "summary": "Wraps initial imaging predictions in a shared budgeted controller that can stop, inspect more evidence, repair, or reject; evaluates 512 execution cases and failure-enriched stress tests, reporting fewer wrong accepts while explicitly trading acceptance coverage against accuracy.",
+    "featured": false
   }
 ]
