@@ -10461,17 +10461,17 @@
     "agent_type": [
       "multi-agent"
     ],
-    "paper_url": "https://arxiv.org/abs/2608.18072",
-    "code_url": null,
+    "paper_url": "https://doi.org/10.3389/fradi.2026.1961438",
+    "code_url": "https://github.com/lab-rasool/Multi-agent-AI-system-for-Radiology-Report-Structuring-and-Quality-Assurance",
     "project_url": null,
     "dataset_url": null,
     "benchmark_url": null,
-    "venue": "arXiv",
+    "venue": "Frontiers in Radiology",
     "tags": [
       "multi-agent",
       "quality assurance"
     ],
-    "summary": "Locally deployed multi-agent pipeline restructures 22,270 CT report sentences into standardized anatomical sections while flagging findings-impression mismatches, gender-anatomy conflicts, and undocumented critical-finding communication, rated \"excellent\" or \"good\" by independent radiologists in 84% of evaluated reports.",
+    "summary": "Combines local rule-based and LLM agents to structure 638 CT reports and check report inconsistencies; two radiologists reviewed 45 reports deliberately enriched for flagged cases, agreeing on correct restructuring in 31, with QA rated good or excellent in 84% of the reviewed subset.",
     "featured": false
   },
   {
@@ -17263,6 +17263,117 @@
       "verification budget"
     ],
     "summary": "Wraps initial imaging predictions in a shared budgeted controller that can stop, inspect more evidence, repair, or reject; evaluates 512 execution cases and failure-enriched stress tests, reporting fewer wrong accepts while explicitly trading acceptance coverage against accuracy.",
+    "featured": false
+  },
+  {
+    "title": "Agentic Reinforcement Learning with Immediate and Prospective Credit Assignment for Medical Visual Reasoning",
+    "year": 2026,
+    "domain": "Medical VLM",
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "visual question answering",
+      "visual evidence acquisition"
+    ],
+    "agent_type": [
+      "tool-using",
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.33777",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "reinforcement learning",
+      "visual grounding",
+      "credit assignment"
+    ],
+    "summary": "MedPACT trains a single VLM to select image observations using immediate answer support and content-controlled credit for subsequent actions; evaluates 4B and 8B models on six medical VQA benchmarks, with SLAKE and PathVQA evaluation restricted to binary questions.",
+    "featured": false
+  },
+  {
+    "title": "Auditable Clinical Support with Decision Agents",
+    "year": 2026,
+    "domain": "Clinical Reasoning",
+    "modality": null,
+    "task": [
+      "clinical diagnosis",
+      "evidence acquisition",
+      "decision auditing"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.23700",
+    "code_url": "https://github.com/peterhan91/Decision2Care",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "clinical reasoning",
+      "auditability",
+      "imaging reports",
+      "retrospective evaluation"
+    ],
+    "summary": "Decision2Care scores explicit options and executes fixed decision rules while recording each work-up; evaluates 546 emergency admissions across 12 diseases and audits imaging-report dependence in four confident errors, with prospective validation still needed.",
+    "featured": false
+  },
+  {
+    "title": "MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution",
+    "year": 2026,
+    "domain": "Workflow Simulation",
+    "modality": null,
+    "task": [
+      "harness optimization",
+      "clinical workflow execution"
+    ],
+    "agent_type": [
+      "tool-using",
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.26806",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "self-evolving",
+      "harness learning",
+      "EHR",
+      "supporting clinical methods"
+    ],
+    "summary": "Jointly trains Solver and Improver roles so failure-derived clinical harnesses and the strategy that writes them evolve together; evaluates FHIR workflows and EHR text-to-SQL tasks, including held-out workflows and transfer across models and databases.",
+    "featured": false
+  },
+  {
+    "title": "MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": null,
+    "task": [
+      "GUI workflow evaluation",
+      "clinical action verification"
+    ],
+    "agent_type": null,
+    "paper_url": "https://arxiv.org/abs/2611.30983",
+    "code_url": "https://github.com/yitong-qiao/MedUIGym",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "benchmark",
+      "GUI",
+      "EHR",
+      "reinforcement learning",
+      "supporting clinical methods"
+    ],
+    "summary": "Provides 15,739 clinical EHR tasks from 17 sources with screenshot-driven mouse-and-keyboard interaction and a paired native-tool interface over the same records; evaluates twelve VLMs and verifies required actions as well as answers, supporting offline and online agent training.",
     "featured": false
   }
 ]

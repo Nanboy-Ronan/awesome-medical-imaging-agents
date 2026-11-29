@@ -11,9 +11,9 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Agent Mechanisms](#agent-mechanisms)
   - [RAG and Retrieval (74)](#rag-and-retrieval-74)
   - [Multi-Agent Collaboration (190)](#multi-agent-collaboration-190)
-  - [Reinforcement Learning (61)](#reinforcement-learning-61)
+  - [Reinforcement Learning (62)](#reinforcement-learning-62)
   - [Human-in-the-Loop (36)](#human-in-the-loop-36)
-  - [Self-Evolving and Self-Improving Agents (37)](#self-evolving-and-self-improving-agents-37)
+  - [Self-Evolving and Self-Improving Agents (38)](#self-evolving-and-self-improving-agents-38)
 - [Trustworthiness](#trustworthiness)
   - [Fairness and Bias (8)](#fairness-and-bias-8)
   - [Hallucination and Reliability (52)](#hallucination-and-reliability-52)
@@ -172,7 +172,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Beyond Medical Diagnostics: How Medical Multimodal Large Language Models Think in Space](https://arxiv.org/abs/2603.13800) — arXiv (2026) · *Benchmarks*
 - [DentAgent: Evidence-Centric Multi-Agent Coordination for Multimodal Dental Reasoning](https://arxiv.org/abs/2608.18878) — arXiv (2026) · *Radiology Agents*
 - [VLM- and LLM-Driven Multi-Agent System for PET Image Denoising](https://arxiv.org/abs/2608.13791) — arXiv (2026) · *3D Imaging Agents*
-- [Multi-Agent AI System for Radiology Report Structuring and Quality Assurance with Independent Radiologist Evaluation](https://arxiv.org/abs/2608.18072) — arXiv (2026) · *Report Generation Agents*
+- [Multi-Agent AI System for Radiology Report Structuring and Quality Assurance with Independent Radiologist Evaluation](https://doi.org/10.3389/fradi.2026.1961438) — Frontiers in Radiology (2026) · *Report Generation Agents*
 - [OphAgent: A Generalisable Ophthalmic Agentic System for Global Eye Care](https://doi.org/10.21203/rs.3.rs-9189179/v1) — Research Square preprint (2026) · *Ophthalmology Agents*
 - [NeuroPilot: An Agent-Driven Smart Pipeline for Processing, Quality Control, and Managing Neuroimages](https://arxiv.org/abs/2608.07541) — arXiv (2026) · *3D Imaging Agents*
 - [A Discordance-Aware Multimodal Framework with Multi-Agent Clinical Reasoning](https://arxiv.org/abs/2604.16333) — arXiv (2026) · *Radiology Agents*
@@ -292,7 +292,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Multitask radiological modality invariant landmark localization using deep reinforcement learning](https://proceedings.mlr.press/v121/parekh20a.html) — MIDL 2020 (2020) · *3D Imaging Agents*
 - [Multiple Landmark Detection using Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1907.00318) — MICCAI 2019 (2019) · *3D Imaging Agents*
 
-### Reinforcement Learning (61)
+### Reinforcement Learning (62)
 
 - [Anatomical Landmark-Guided Deep Reinforcement Learning for Autonomous Gastric Navigation](https://arxiv.org/abs/2605.08269) — arXiv (2026) · *Endoscopy Agents*
 - [Reinforcement Learning for Follow-the-Leader Robotic Endoscopic Navigation via Synthetic Data](https://arxiv.org/abs/2601.02798) — arXiv (2026) · *Endoscopy Agents*
@@ -335,6 +335,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Interleaving anatomical inspection and diagnostic reasoning for explainable radiology report generation](https://arxiv.org/abs/2611.14018) — arXiv (2026) · *Report Generation Agents*
 - [BiliVLA: Scene-Aware Vision-Language-Action Model with Reinforcement Learning for Autonomous Biliary Endoscopic Navigation](https://arxiv.org/abs/2606.23531) — 2026 · *Endoscopy Agents*
 - [Task-Based CT Protocol Optimization Using Reinforcement Learning and Virtual Imaging Trials](https://arxiv.org/abs/2609.13309) — 2026 · *3D Imaging Agents*
+- [Agentic Reinforcement Learning with Immediate and Prospective Credit Assignment for Medical Visual Reasoning](https://arxiv.org/abs/2611.33777) — 2026 · *Medical VLM Agents*
 - [MedPrune: Topology-Efficient Multimodal Multi-Agent Communication Evolution for Medical VQA Tasks](https://arxiv.org/abs/2610.06695) — 2026 · *Medical VLM Agents*
 - [Skin-R1: Clinical Knowledge-Guided Dermatological Diagnosis Using Vision-Language Models](https://arxiv.org/abs/2511.14900) — 2026 · *Medical VLM Agents*
 - [SkinFlow: Efficient Information Transmission for Open Dermatological Diagnosis via Dynamic Visual Encoding and Staged RL](https://arxiv.org/abs/2601.09136) — 2026 · *Medical VLM Agents*
@@ -395,7 +396,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [ChatCAD+: Towards a Universal and Reliable Interactive CAD using LLMs](https://arxiv.org/abs/2305.15964) — arXiv (2023) · *Medical VLM Agents*
 - [Iteratively-Refined Interactive 3D Medical Image Segmentation with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1911.10334) — CVPR (2020) · *Segmentation Agents*
 
-### Self-Evolving and Self-Improving Agents (37)
+### Self-Evolving and Self-Improving Agents (38)
 
 - [Shifting Adaptation from Weight Space to Memory Space: A Memory-Augmented Agent for Medical Image Segmentation](https://arxiv.org/abs/2603.05873) — arXiv (2026) · *Segmentation Agents*
 - [TheraAgent: Multi-Agent Framework with Self-Evolving Memory and Evidence-Calibrated Reasoning for PET Theranostics](https://arxiv.org/abs/2603.13676) — arXiv (2026) · *3D Imaging Agents*
@@ -430,6 +431,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [MSM-Mem: A Universal Medical Structured Multimodal Memory Framework for Medical AI Agents](https://arxiv.org/abs/2608.21810) — NeurIPS 2026 GenAI4Health workshop (2026) · *Workflow Agents*
 - [EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents](https://arxiv.org/abs/2611.33909) — arXiv (2026) · *Workflow Agents*
 - [MedSkill-E²: Evaluating and Evolving Skills for Medical Agents](https://arxiv.org/abs/2611.34250) — arXiv (2026) · *Benchmarks*
+- [MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution](https://arxiv.org/abs/2611.26806) — arXiv (2026) · *Workflow Agents*
 - [MedAgentSim: Self-Evolving Multi-Agent Simulations for Realistic Clinical Interactions](https://arxiv.org/abs/2503.22678) — MICCAI 2025 (2025) · *Workflow Agents*
 - [MedReflect: Teaching Medical LLMs to Self-Improve via Reflective Correction](https://arxiv.org/abs/2510.03687) — arXiv (2025) · *Clinical Reasoning Agents*
 - [Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents](https://arxiv.org/pdf/2405.02957) — arXiv (2024) · *Workflow Agents*

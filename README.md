@@ -27,14 +27,14 @@ For research planning, start with the [20-work comparison and evidence ledger](d
   - [3D CT / MRI / Volumetric Imaging Agents (43)](#3d-ct--mri--volumetric-imaging-agents-43)
   - [Segmentation and Annotation Agents (26)](#segmentation-and-annotation-agents-26)
   - [Report Generation Agents (26)](#report-generation-agents-26)
-  - [Medical Vision-Language Model (VLM) Agents (45)](#medical-vision-language-model-vlm-agents-45)
+  - [Medical Vision-Language Model (VLM) Agents (46)](#medical-vision-language-model-vlm-agents-46)
 - [Tool-Using and Multi-Agent Frameworks](#tool-using-and-multi-agent-frameworks)
-  - [Clinical Reasoning Agents (79)](#clinical-reasoning-agents-79)
+  - [Clinical Reasoning Agents (80)](#clinical-reasoning-agents-80)
   - [Workflow and Simulation Agents (64)](#workflow-and-simulation-agents-64)
-  - [Agent Skills and Tool Learning (17)](#agent-skills-and-tool-learning-17)
+  - [Agent Skills and Tool Learning (18)](#agent-skills-and-tool-learning-18)
 - [Benchmarks and Evaluation](#benchmarks-and-evaluation)
   - [Benchmark Overview](#benchmark-overview)
-  - [Benchmark Papers (62)](#benchmark-papers-62)
+  - [Benchmark Papers (63)](#benchmark-papers-63)
   - [Safety, Robustness, and Fairness (47)](#safety-robustness-and-fairness-47)
 - [Toolboxes](#toolboxes)
 - [Surveys and Position Papers (29)](#surveys-and-position-papers-29)
@@ -49,9 +49,9 @@ Classify each work along four independent axes: **where it is used**, **what it 
 
 | Browse by | Categories | Entry points |
 |---|---|---|
-| **Application and input** | Radiology, pathology, ultrasound, endoscopy/surgery, ophthalmology; CT/MRI/PET volumes; multimodal inputs | [Imaging domains](#imaging-domains) · [3D imaging](#3d-ct--mri--volumetric-imaging-agents-43) · [Medical VLMs](#medical-vision-language-model-vlm-agents-45) |
-| **Clinical task** | Acquisition and navigation; diagnosis and reasoning; segmentation and annotation; reporting; treatment planning; workflow and simulation | [Segmentation](#segmentation-and-annotation-agents-26) · [Reporting](#report-generation-agents-26) · [Reasoning](#clinical-reasoning-agents-79) · [Workflows](#workflow-and-simulation-agents-64) |
-| **Agent mechanism** | Tool use, retrieval, multi-agent collaboration, reinforcement learning, human feedback, memory and self-improvement | [Frameworks](#tool-using-and-multi-agent-frameworks) · [Skills](#agent-skills-and-tool-learning-17) · [Mechanism index](docs/themes.md#agent-mechanisms) |
+| **Application and input** | Radiology, pathology, ultrasound, endoscopy/surgery, ophthalmology; CT/MRI/PET volumes; multimodal inputs | [Imaging domains](#imaging-domains) · [3D imaging](#3d-ct--mri--volumetric-imaging-agents-43) · [Medical VLMs](#medical-vision-language-model-vlm-agents-46) |
+| **Clinical task** | Acquisition and navigation; diagnosis and reasoning; segmentation and annotation; reporting; treatment planning; workflow and simulation | [Segmentation](#segmentation-and-annotation-agents-26) · [Reporting](#report-generation-agents-26) · [Reasoning](#clinical-reasoning-agents-80) · [Workflows](#workflow-and-simulation-agents-64) |
+| **Agent mechanism** | Tool use, retrieval, multi-agent collaboration, reinforcement learning, human feedback, memory and self-improvement | [Frameworks](#tool-using-and-multi-agent-frameworks) · [Skills](#agent-skills-and-tool-learning-18) · [Mechanism index](docs/themes.md#agent-mechanisms) |
 | **Evaluation and resources** | Task/process evaluation; reliability, safety, fairness and privacy; benchmarks, datasets, tools, foundation models and surveys | [Benchmarks](#benchmarks-and-evaluation) · [Trustworthiness index](docs/themes.md#trustworthiness) · [Datasets](docs/datasets.md) · [Foundation models](docs/foundation-models.md) · [Surveys](#surveys-and-position-papers-29) |
 
 The main list gives each paper a primary home; the [themes index](docs/themes.md) provides overlapping views. Section counts describe entries in that section, not disjoint totals across the taxonomy. See the [classification guide](docs/taxonomy.md) for definitions, examples, and contribution rules.
@@ -388,7 +388,7 @@ Agents focused on automated imaging report drafting, refinement, evaluation, and
 - [A Multi-Agent Framework for Automated MRI Reporting in Glioma: A Real-World Clinical Validation](https://papers.miccai.org/miccai-2026-sat/MedAgent_007.html) - Specialist agents align multi-sequence MRI, segment abnormalities, grade glioma, and draft and review reports under human oversight; evaluated retrospectively on 63 adult cases (MICCAI 2026 MedAgent workshop, 2026).
 - [MAC-RRG: Iterative Multi-Agent Collaboration for X-ray Radiology Report Generation](https://arxiv.org/abs/2609.26124) - Structured knowledge-graph and medical-reference agents supply complementary evidence to iteratively refine chest X-ray reports on IU X-ray, MIMIC-CXR, and CheXpert Plus (arXiv, 2026; [Code](https://github.com/Event-AHU/Medical_Image_Analysis/tree/main/MAC_RRG)).
 - [STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation](https://arxiv.org/abs/2608.24237) - Diagnosis, Attribute, and Temporal Change Agents produce explicit intermediate evidence for longitudinal chest X-ray reports, with the Temporal Change Agent trained via Progression-Aware GRPO and a Consistency Gate plus Validation Agent verifying outputs, more than doubling Longitudinal Change Concordance on Longitudinal-MIMIC (arXiv, 2026).
-- [Multi-Agent AI System for Radiology Report Structuring and Quality Assurance with Independent Radiologist Evaluation](https://arxiv.org/abs/2608.18072) - Locally deployed multi-agent pipeline restructures 22,270 CT report sentences into standardized anatomical sections while flagging findings-impression mismatches, gender-anatomy conflicts, and undocumented critical-finding communication, rated "excellent" or "good" by independent radiologists in 84% of evaluated reports (arXiv, 2026).
+- [Multi-Agent AI System for Radiology Report Structuring and Quality Assurance with Independent Radiologist Evaluation](https://doi.org/10.3389/fradi.2026.1961438) - Combines local rule-based and LLM agents to structure 638 CT reports and check report inconsistencies; two radiologists reviewed 45 reports deliberately enriched for flagged cases, agreeing on correct restructuring in 31, with QA rated good or excellent in 84% of the reviewed subset (Frontiers in Radiology, 2026; [Code](https://github.com/lab-rasool/Multi-agent-AI-system-for-Radiology-Report-Structuring-and-Quality-Assurance)).
 - [MonteRET: AI Agent Enhancing Multimodal LLMs with Multi-granularity Knowledge Retrieval for Chest CT Report Generation](https://arxiv.org/abs/2607.14264) - Region-aware retrieval-enhanced framework that integrates global and region-level chest CT representations, retrieves clinically relevant knowledge, and refines findings sections through a knowledge-guided report-rewriting agent, improving recall and radiologist-rated quality over prior methods (arXiv, 2026).
 - [CogRad: A Cognitively-Inspired Multi-Agent Framework for Radiology Report Generation](https://arxiv.org/abs/2607.03853) - Coordinates Scout, Investigator, Writer, and Verifier agents that locate suspicious regions, focus analysis, draft findings, and validate each claim against the chest X-ray before finalizing the report (arXiv, 2026).
 - [AtomiMed: Hierarchical Atomic Fact-Checking for Universal Clinical-Aware Medical Report Evaluation](https://arxiv.org/abs/2606.31292) - Decomposes medical reports into a hierarchy of Atomic Clinical Facts and runs an agentic cross-verification loop that simulates multi-radiologist peer review to score diagnostic and descriptive accuracy, released with the OmniMRG-Bench benchmark spanning X-ray, CT, MRI, and ultrasound (arXiv, 2026; [Code](https://github.com/Venn2336/MRGEvalkit)).
@@ -406,10 +406,11 @@ Agents focused on automated imaging report drafting, refinement, evaluation, and
 - [Medical AI Consensus: A Multi-Agent Framework for Radiology Report Generation and Evaluation](http://arxiv.org/abs/2509.17353) - Ensembles expert agents to reach consensus on imaging impressions (arXiv, 2025).
 - [Hybrid Retrieval-Generation Reinforced Agent for Medical Image Report Generation](http://arxiv.org/abs/1805.08298) - Early agent that jointly retrieves priors and drafts radiology reports (arXiv, 2018).
 
-### Medical Vision-Language Model (VLM) Agents (45)
+### Medical Vision-Language Model (VLM) Agents (46)
 
 Vision-language agents that combine imaging encoders, language models, tools, and clinical reasoning. Includes broad multimodal agents that reason jointly over multiple imaging modalities and clinical text.
 
+- [Agentic Reinforcement Learning with Immediate and Prospective Credit Assignment for Medical Visual Reasoning](https://arxiv.org/abs/2611.33777) - MedPACT trains a single VLM to select image observations using immediate answer support and content-controlled credit for subsequent actions; evaluates 4B and 8B models on six medical VQA benchmarks, with SLAKE and PathVQA evaluation restricted to binary questions (arXiv, 2026).
 - [Not All Evidence Is Admissible: Evidence Governance for Tool-Augmented Medical Agents](https://arxiv.org/abs/2611.22169) - CIEG writes tool outputs as input-checkable cards and uses an independent checker to decide which enter a frozen reasoner's context, without training; evaluates evidence filtering on medical QA, fundus glaucoma screening, and CXR pneumonia classification (arXiv, 2026).
 - [Visual Harness Scales General VLMs to Medical Images](https://arxiv.org/abs/2611.22815) - VERA equips general VLMs with interactive image tools and persistent evidence memory, then assesses omissions and finding reliability to guide further inspection, measurement, and answer revision; evaluated on 11 tasks across four imaging modalities (arXiv, 2026).
 - [SkinMind: Equipping Agentic RAG with Human-Inspired Graph Probing for Reliable Dermatology AI](https://arxiv.org/abs/2611.08935) - An orchestrator uses eight graph-probing tools to explore a dermatology knowledge graph built from guidelines, textbooks, and 423K images, assembling a query-specific evidence subgraph; improves average scores on six dermatology VQA benchmarks by nearly nine points over direct answering. (arXiv, 2026).
@@ -460,10 +461,11 @@ Vision-language agents that combine imaging encoders, language models, tools, an
 
 Agents and frameworks for general clinical reasoning, workflow automation, simulation, and tool/skill learning that span beyond a single imaging modality.
 
-### Clinical Reasoning Agents (79)
+### Clinical Reasoning Agents (80)
 
 Agents for diagnosis, differential reasoning, treatment planning, retrieval, and clinical decision support.
 
+- [Auditable Clinical Support with Decision Agents](https://arxiv.org/abs/2611.23700) - Decision2Care scores explicit options and executes fixed decision rules while recording each work-up; evaluates 546 emergency admissions across 12 diseases and audits imaging-report dependence in four confident errors, with prospective validation still needed (arXiv, 2026; [Code](https://github.com/peterhan91/Decision2Care)).
 - [MDTeamGPT: Mitigating Context Collapse and Enabling Self-Evolution in Medical Multi-Agent Reasoning](https://aclanthology.org/2026.findings-acl.1427/) - A lead physician compresses and reorganizes multi-round specialist consensus, while separate knowledge bases retrieve verified trajectories and reflected errors to support subsequent consultations; evaluated on MedQA, PubMedQA, VQA-RAD, SLAKE, and collected clinical problems (Findings of ACL 2026, 2026).
 - [TrustMed-RL: Long-Horizon Reinforcement Learning for Evidence-Grounded Clinical Diagnosis](https://arxiv.org/abs/2610.04387) - An 8B vision-language policy trained with clinically adapted GiGPO acts across interviews, examinations, tests, specialist consultation, and literature search on PubMed rare-disease cases with more than 24,000 annotated image panels; it reaches 37.1% diagnostic accuracy on 2,500 cases (+12.4 points over SFT), and physicians rate 83% of 200 reviewed trajectories 4–5 for evidential grounding (arXiv, 2026).
 - [A Clinical Guideline-Grounded Hybrid Agentic Framework for Holistic Epilepsy Management](https://papers.miccai.org/miccai-2026/0004-Paper2852.html) - EPI-GUIDE combines modality-specific discriminative models and generative agents under a guideline-grounded orchestrator that iteratively reconciles evidence for six epilepsy management tasks across two datasets (MICCAI 2026, 2026; [Code](https://github.com/khoapham154/epi_guide)).
@@ -613,10 +615,11 @@ Agents and environments for clinical workflow automation, simulation, and operat
 - [Simple Agents Outperform Experts in Biomedical Imaging Workflow Optimization](https://arxiv.org/abs/2512.06006) - Simple LLM agent framework automatically generates adaptation code for production biomedical imaging pipelines using small gold-standard validation sets, consistently outperforming human-expert manual adaptation (arXiv, 2025).
 - [Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents](https://arxiv.org/pdf/2405.02957) - End-to-end hospital simulator with evolvable patient, clinician, and administrative agents (arXiv, 2024).
 
-### Agent Skills and Tool Learning (17)
+### Agent Skills and Tool Learning (18)
 
 Agents and audits focused specifically on how medical agents acquire, retrieve, and govern reusable tools and skills.
 
+- [MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution](https://arxiv.org/abs/2611.26806) - Jointly trains Solver and Improver roles so failure-derived clinical harnesses and the strategy that writes them evolve together; evaluates FHIR workflows and EHR text-to-SQL tasks, including held-out workflows and transfer across models and databases (arXiv, 2026).
 - [EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents](https://arxiv.org/abs/2611.33909) - Distills successful and failed medical-agent dialogues into conditional workflows, requiring source-grounded review and execution validation before skill-library updates; evaluates accuracy, tool calls, and transfer across four chest X-ray benchmarks and seven foundation models (arXiv, 2026).
 - [EATS: Scaling Tool-Use Experience for Medical Reasoning Agents](https://arxiv.org/abs/2611.33897) - Retrieves past queries, tool choices, arguments, and self-evaluated feedback to guide new medical tool selections without ground-truth supervision for memory construction; evaluated on ChestAgentBench, CheXbench, MIMIC-CXR, and SLAKE-VQA across three multimodal LLMs (arXiv, 2026; [Code](https://github.com/Limingyuan001/EATS)).
 - [System 1 agents: a method for local, reliable and fast agentic AI](https://arxiv.org/abs/2611.21053) - Compiles tool schemas and requests into multiple-choice decisions so a local agent selects tools and fills arguments without generating text; evaluated on 1,952 requests to 157 biomedical tools, with separate tool-choice and argument-filling measures (arXiv, 2026; [Code](https://github.com/eltzanis/SystemOneAgents)).
@@ -659,8 +662,9 @@ Benchmarks with explicit imaging modality and task metadata.
 - [SpatialMed](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents#benchmark-spatialmed) - VQA, 3D spatial reasoning, benchmark for CT.
 - [UltraG-Bench](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents#benchmark-ultrag-bench) - Instruction-guided segmentation, evidence-grounded VQA and report generation for Ultrasound ([Code](https://github.com/zhuqh19/UltraG-Bench)).
 
-### Benchmark Papers (62)
+### Benchmark Papers (63)
 
+- [MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows](https://arxiv.org/abs/2611.30983) - Provides 15,739 clinical EHR tasks from 17 sources with screenshot-driven mouse-and-keyboard interaction and a paired native-tool interface over the same records; evaluates twelve VLMs and verifies required actions as well as answers, supporting offline and online agent training (arXiv, 2026; [Code](https://github.com/yitong-qiao/MedUIGym)).
 - [MedSkill-E²: Evaluating and Evolving Skills for Medical Agents](https://arxiv.org/abs/2611.34250) - Introduces EBU-Bench across 12 medical task groups to compare autonomous skill use with explicitly guided application of the same skill; EBU-Evolve distills paired execution feedback into revised instructions, with evaluation on unseen tasks within a skill and transfer across models and harnesses (arXiv, 2026).
 - [Diagnostic Accuracy and Navigation Behavior of Vision-Language Model Agents Reading Emergency CT and MRI Examinations](https://arxiv.org/abs/2611.23480) - Retrospective study compares six VLM agents across four viewing strategies on 100 emergency examinations and radiologists on 30 shared cases; free navigation yields lower pooled accuracy than single-request all-slice or key-slice inputs, with persistent early hypotheses and overconfidence (arXiv, 2026).
 - [NIBench: benchmarking autonomous AI agents for execution, skill evolution and scientific judgment in neuroimaging](https://arxiv.org/abs/2611.15831) - Evaluates 19 models on neuroimaging execution and workflow reconstruction across 56 tasks, skill distillation and transfer, and 36 Alzheimer's research claims; reproducible computations can still yield conclusions that disagree with expert answers (arXiv, 2026).
@@ -842,4 +846,4 @@ Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
 - Structured metadata for this list is maintained in [data/papers.yml](data/papers.yml).
 - A machine-readable table view is available in [docs/papers.json](docs/papers.json).
 - Supporting resources: [foundation models](docs/foundation-models.md), [datasets](docs/datasets.md), and the [generated themes index](docs/themes.md).
-- Last updated: 2026-11-27.
+- Last updated: 2026-11-29.
