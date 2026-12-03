@@ -17375,5 +17375,154 @@
     ],
     "summary": "Provides 15,739 clinical EHR tasks from 17 sources with screenshot-driven mouse-and-keyboard interaction and a paired native-tool interface over the same records; evaluates twelve VLMs and verifies required actions as well as answers, supporting offline and online agent training.",
     "featured": false
+  },
+  {
+    "title": "MASTER: Medical Annotation Skills Transferred from Expert Recordings",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "CT",
+      "MRI"
+    ],
+    "task": [
+      "segmentation",
+      "annotation",
+      "skill transfer"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.02289",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "expert demonstrations",
+      "GUI",
+      "skill learning",
+      "3D imaging"
+    ],
+    "summary": "Learns executable annotation skills from expert recordings, then operates ITK-SNAP to annotate, inspect, and refine 3D masks; adapts to an unseen target using one demonstration and its reference annotation, with evaluation on seven CT and MRI segmentation tasks without task-specific model retraining.",
+    "featured": false
+  },
+  {
+    "title": "CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology",
+    "year": 2026,
+    "domain": "Pathology",
+    "modality": [
+      "cytology"
+    ],
+    "task": [
+      "classification",
+      "finding generation",
+      "consistency assessment"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.01018",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "human-in-the-loop",
+      "pulmonary cytology",
+      "local inference",
+      "quality assurance"
+    ],
+    "summary": "Combines hard-coded workflow control with a local LLM that selects three pulmonary cytology tools and checks consistency between classifications and generated findings; routes inconsistent results to expert review and consistent results to routine final review, using 1,059 paired images and descriptions from 279 cases for tool training and system evaluation.",
+    "featured": false
+  },
+  {
+    "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "year": 2026,
+    "domain": "Workflow Simulation",
+    "modality": [
+      "WSI"
+    ],
+    "task": [
+      "agent composition",
+      "workflow verification",
+      "PD-L1 scoring"
+    ],
+    "agent_type": [
+      "tool-using",
+      "multi-agent"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.02356",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "self-evolving",
+      "harness learning",
+      "digital pathology",
+      "component ecosystem"
+    ],
+    "summary": "Assembles task-specific medical agents from a relation graph of over 10,000 components; an independent evaluator reviews trial runs before revised configurations return for reuse, with five case studies including PD-L1 whole-slide scoring that reports 0.930 intraclass correlation against pathologist scores.",
+    "featured": false
+  },
+  {
+    "title": "STAGE-Med: A Multi-Agent Framework for Interactive Medical Diagnosis Based on Structured Action Spaces and Global Exploration",
+    "year": 2026,
+    "domain": "Clinical Reasoning",
+    "modality": null,
+    "task": [
+      "clinical diagnosis",
+      "examination selection"
+    ],
+    "agent_type": [
+      "multi-agent"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.35332",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "clinical reasoning",
+      "action spaces",
+      "imaging reports",
+      "retrospective evaluation"
+    ],
+    "summary": "Partitions history, laboratory, and imaging requests among three diagnostic agents sharing observations and differential diagnoses, while a global agent explores the full action space; evaluates training-free coordination on MIMIC-IV-derived cases through a record-based examiner rather than direct image interpretation.",
+    "featured": false
+  },
+  {
+    "title": "TriSegAgent: Context-Efficient 3D Annotation with MLLMs via Tri-Planes",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "multimodal"
+    ],
+    "task": [
+      "3D segmentation",
+      "annotation",
+      "mask refinement"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.30240",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "3D imaging",
+      "visual grounding",
+      "context efficiency",
+      "interactive segmentation"
+    ],
+    "summary": "Uses three orthogonal image planes for iterative MLLM judgments while a visual harness maps corrections to exact 3D voxel clicks and checks candidate masks; evaluates 690 regions from 35 public datasets across three modalities, distinguishing datasets seen and unseen by the localization and segmentation models.",
+    "featured": false
   }
 ]
