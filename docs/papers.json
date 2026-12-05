@@ -17524,5 +17524,243 @@
     ],
     "summary": "Uses three orthogonal image planes for iterative MLLM judgments while a visual harness maps corrections to exact 3D voxel clicks and checks candidate masks; evaluates 690 regions from 35 public datasets across three modalities, distinguishing datasets seen and unseen by the localization and segmentation models.",
     "featured": false
+  },
+  {
+    "title": "Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning",
+    "year": 2026,
+    "domain": "Pathology",
+    "modality": [
+      "whole-slide imaging"
+    ],
+    "task": [
+      "diagnosis",
+      "evidence navigation"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.05599",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "reinforcement-learning",
+      "whole-slide imaging",
+      "teacher guidance",
+      "GRPO"
+    ],
+    "summary": "STAGER separates spatial retrieval, handled by a frozen vision-language retriever, from WSI agent reasoning and supplies teacher guidance at the states the student actually visits before outcome-based GRPO; across five WSI tasks a 9B agent reaches 44.77% macro accuracy (35.25% untuned), comparable to an unadapted 35B agent under the same retrieval interface.",
+    "featured": false
+  },
+  {
+    "title": "Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "CT",
+      "cone-beam CT",
+      "MRI",
+      "laparoscopic video"
+    ],
+    "task": [
+      "segmentation",
+      "annotation",
+      "reader study"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.04626",
+    "code_url": "https://github.com/AImageLab-zip/yggdrasil4",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "human-in-the-loop",
+      "interactive segmentation",
+      "reader study",
+      "annotation platform"
+    ],
+    "summary": "The Yggdrasil platform registers eight AI agents alongside four expert annotators using the same interactive model, guidelines, and tools on 947 targets across CT, cone-beam CT, MRI, and laparoscopic video; the best agent reaches 0.669 Dice versus 0.716 for readers, agent confidence tracks accuracy, and correcting agent masks takes 0.63 of the time needed to annotate from scratch.",
+    "featured": false
+  },
+  {
+    "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
+    "year": 2026,
+    "domain": "Ultrasound",
+    "modality": [
+      "echocardiography"
+    ],
+    "task": [
+      "quantitative measurement",
+      "question answering"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.37877",
+    "code_url": "https://github.com/xy-liang22/EchoMERIT",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "hallucination",
+      "deterministic verification",
+      "tool correction",
+      "memory"
+    ],
+    "summary": "A deterministic verification harness checks tool outputs, physiological consistency, formulas, units, and evidence citations with bounded self-correction and refuses unsupported queries, while attribution-conditioned calibration corrects frozen cardiac-encoder errors and a read-only memory supplies workflow playbooks; on a benchmark built from MIMIC-IV-Echo and EchoNet, verification-guided training raises an 8B planner from 56.6% to 70.3% study accuracy and cuts invalid tool calls from 0.56 to 0.01 per query.",
+    "featured": false
+  },
+  {
+    "title": "SAGA: A Surgical Agentic Generation Architecture for Perception-in-the-Loop Controllable Video Generation",
+    "year": 2026,
+    "domain": "Endoscopy",
+    "modality": [
+      "surgical video"
+    ],
+    "task": [
+      "video generation",
+      "controllable synthesis"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.37029",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "surgical video",
+      "perception-in-the-loop",
+      "verification",
+      "benchmark"
+    ],
+    "summary": "An agent wraps frozen surgical video generators with instrument state estimation, verification, refinement, and cross-segment feedback so generated motion follows commanded trajectories without generator training; introduces SurgControl-Bench and compares four generator families, with best-of-six selection lowering TAPIR endpoint error for all four.",
+    "featured": false
+  },
+  {
+    "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
+    "year": 2026,
+    "domain": "Ultrasound",
+    "modality": [
+      "echocardiography"
+    ],
+    "task": [
+      "diagnosis",
+      "report generation",
+      "longitudinal analysis"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.35311",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "echocardiography",
+      "self-reflection",
+      "view classification",
+      "longitudinal"
+    ],
+    "summary": "EchoKepler predicts acquisition views, selects among 24 diagnostic tools per patient over multiple turns, reflects on gathered evidence, and writes reports; on held-out UW Medicine cohorts it predicts surgical indications with 0.958 AUROC, selective tool invocation outperforms running every tool, and serial studies are compared to track disease progression.",
+    "featured": false
+  },
+  {
+    "title": "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?",
+    "year": 2026,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "lesion detection"
+    ],
+    "agent_type": [
+      "self-evolving"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.33836",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "self-improving",
+      "brain metastases",
+      "failure analysis",
+      "small lesions"
+    ],
+    "summary": "LANTERN attributes each missed lesion to one of four causes, has an LLM mentor revise one development level per round, and keeps changes only under a rule fixed before the first round; over 15 unattended rounds a fine-tuned 4B MLLM's BraTS-MET lesion sensitivity at one false positive per scan rises from 75% to 94%, holding at 89% on an external cohort and 77% on unseen meningiomas.",
+    "featured": false
+  },
+  {
+    "title": "RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization",
+    "year": 2026,
+    "domain": "Radiology",
+    "modality": [
+      "CT",
+      "radiotherapy dose"
+    ],
+    "task": [
+      "radiotherapy planning",
+      "dose-mimicking optimization"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.33821",
+    "code_url": "https://github.com/miaot-usc/RadOncGym",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "WACV 2027 (accepted)",
+    "tags": [
+      "radiotherapy",
+      "treatment planning",
+      "surrogate verifier",
+      "agent environment"
+    ],
+    "summary": "An LLM agent iteratively tunes 12 planning-objective weights for dose-mimicking optimization, using a surrogate verifier for fast feedback and deciding when to spend a limited budget of full planning solves; evaluated on 600 patient-prediction contexts from 60 OpenKBP head-and-neck patients against non-agent weight-tuning methods under the same solve budget.",
+    "featured": false
+  },
+  {
+    "title": "Can AI Design a Better nnU-Net? A Hypothesis-Driven Architecture Discovery Loop from Failures to Design Rules",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "CT",
+      "MRI"
+    ],
+    "task": [
+      "segmentation",
+      "architecture design"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.32384",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "AI scientist",
+      "architecture search",
+      "failure analysis",
+      "3D imaging"
+    ],
+    "summary": "LLM agents diagnose structured segmentation errors, state falsifiable hypotheses, and test counterfactual controls inside a frozen nnU-Net pipeline, distilling validated mechanisms into trigger-to-action design rules; the resulting LeanNeXt+ improves over nnU-Net in all 15 evaluated CT/MRI settings, and the loop is compared with random sampling, one-shot LLM generation, and score-selected agent search.",
+    "featured": false
   }
 ]
