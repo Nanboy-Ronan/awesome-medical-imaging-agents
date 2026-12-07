@@ -12,12 +12,12 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
   - [RAG and Retrieval (74)](#rag-and-retrieval-74)
   - [Multi-Agent Collaboration (190)](#multi-agent-collaboration-190)
   - [Reinforcement Learning (63)](#reinforcement-learning-63)
-  - [Human-in-the-Loop (38)](#human-in-the-loop-38)
-  - [Self-Evolving and Self-Improving Agents (40)](#self-evolving-and-self-improving-agents-40)
+  - [Human-in-the-Loop (39)](#human-in-the-loop-39)
+  - [Self-Evolving and Self-Improving Agents (41)](#self-evolving-and-self-improving-agents-41)
 - [Trustworthiness](#trustworthiness)
   - [Fairness and Bias (8)](#fairness-and-bias-8)
   - [Hallucination and Reliability (53)](#hallucination-and-reliability-53)
-  - [Safety and Robustness (50)](#safety-and-robustness-50)
+  - [Safety and Robustness (52)](#safety-and-robustness-52)
   - [Privacy and Federated Learning (10)](#privacy-and-federated-learning-10)
 
 ## Agent Mechanisms
@@ -358,7 +358,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Multitask radiological modality invariant landmark localization using deep reinforcement learning](https://proceedings.mlr.press/v121/parekh20a.html) — MIDL 2020 (2020) · *3D Imaging Agents*
 - [Multiple Landmark Detection using Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1907.00318) — MICCAI 2019 (2019) · *3D Imaging Agents*
 
-### Human-in-the-Loop (38)
+### Human-in-the-Loop (39)
 
 - [MedSAM-Agent: Empowering Interactive Medical Image Segmentation with Multi-turn Agentic Reinforcement Learning](https://arxiv.org/abs/2602.03320) — arXiv (2026) · *Segmentation Agents*
 - [MedClarify: An information-seeking AI agent for medical diagnosis with case-specific follow-up questions](https://arxiv.org/abs/2602.17308) — arXiv (2026) · *Clinical Reasoning Agents*
@@ -389,6 +389,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [MISeg-Agent: A Human-in-the-Loop Agentic Framework for Error Diagnosis and Executable Prompt Review in 3D Medical Image Segmentation](https://arxiv.org/abs/2611.29741) — arXiv (2026) · *Segmentation Agents*
 - [CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology](https://arxiv.org/abs/2612.01018) — arXiv (2026) · *Pathology Agents*
 - [Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation](https://arxiv.org/abs/2612.04626) — arXiv (2026) · *Segmentation Agents*
+- [PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167) — arXiv (2026) · *Pathology Agents*
 - [Beyond Manual Annotation: A Human-AI Collaborative Framework for Medical Image Segmentation Using Only "Better or Worse" Expert Feedback](https://arxiv.org/abs/2507.05815) — arXiv (2025) · *Segmentation Agents*
 - [Towards User-Centered Interactive Medical Image Segmentation in VR with an Assistive AI Agent](https://arxiv.org/abs/2505.07214) — arXiv (2025) · *Segmentation Agents*
 - [AT-CXR: Uncertainty-Aware Agentic Triage for Chest X-rays](https://arxiv.org/abs/2508.19322) — arXiv (2025) · *Radiology Agents*
@@ -399,7 +400,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [ChatCAD+: Towards a Universal and Reliable Interactive CAD using LLMs](https://arxiv.org/abs/2305.15964) — arXiv (2023) · *Medical VLM Agents*
 - [Iteratively-Refined Interactive 3D Medical Image Segmentation with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1911.10334) — CVPR (2020) · *Segmentation Agents*
 
-### Self-Evolving and Self-Improving Agents (40)
+### Self-Evolving and Self-Improving Agents (41)
 
 - [Shifting Adaptation from Weight Space to Memory Space: A Memory-Augmented Agent for Medical Image Segmentation](https://arxiv.org/abs/2603.05873) — arXiv (2026) · *Segmentation Agents*
 - [TheraAgent: Multi-Agent Framework with Self-Evolving Memory and Evidence-Calibrated Reasoning for PET Theranostics](https://arxiv.org/abs/2603.13676) — arXiv (2026) · *3D Imaging Agents*
@@ -437,6 +438,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution](https://arxiv.org/abs/2611.26806) — arXiv (2026) · *Workflow Agents*
 - [Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem](https://arxiv.org/abs/2612.02356) — arXiv (2026) · *Workflow Agents*
 - [Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?](https://arxiv.org/abs/2611.33836) — arXiv (2026) · *3D Imaging Agents*
+- [Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation](https://arxiv.org/abs/2612.05647) — arXiv (2026) · *Segmentation Agents*
 - [MedAgentSim: Self-Evolving Multi-Agent Simulations for Realistic Clinical Interactions](https://arxiv.org/abs/2503.22678) — MICCAI 2025 (2025) · *Workflow Agents*
 - [MedReflect: Teaching Medical LLMs to Self-Improve via Reflective Correction](https://arxiv.org/abs/2510.03687) — arXiv (2025) · *Clinical Reasoning Agents*
 - [Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents](https://arxiv.org/pdf/2405.02957) — arXiv (2024) · *Workflow Agents*
@@ -511,7 +513,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [EH-Benchmark Ophthalmic Hallucination Benchmark and Agent-Driven Top-Down Traceable Reasoning Workflow](https://arxiv.org/abs/2507.22929) — arXiv (2025) · *Benchmarks*
 - [MedHEval: Benchmarking Hallucinations and Mitigation Strategies in Medical Large Vision-Language Models](https://arxiv.org/abs/2503.02157) — arXiv (2025) · *Benchmarks*
 
-### Safety and Robustness (50)
+### Safety and Robustness (52)
 
 - [XrayClaw: Cooperative-Competitive Multi-Agent Alignment for Trustworthy Chest X-ray Diagnosis](https://arxiv.org/abs/2604.02695) — arXiv (2026) · *Radiology Agents*
 - [An Explainable Agentic AI Framework for Uncertainty-Aware and Abstention-Enabled Acute Ischemic Stroke Imaging Decisions](https://arxiv.org/abs/2601.01008) — arXiv (2026) · *Radiology Agents*
@@ -551,6 +553,8 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Not All Evidence Is Admissible: Evidence Governance for Tool-Augmented Medical Agents](https://arxiv.org/abs/2611.22169) — arXiv (2026) · *Medical VLM Agents*
 - [Where Does Hindsight Enter Clinical Agent Benchmarks? An Audit of Simulators and Case Construction](https://arxiv.org/abs/2611.22241) — arXiv (2026) · *Benchmarks*
 - [MedHarness: A Unified Budgeted Runtime for Reliable Medical Imaging Agents](https://arxiv.org/abs/2611.23501) — arXiv (2026) · *Benchmarks*
+- [MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine](https://arxiv.org/abs/2612.05872) — arXiv (2026) · *Benchmarks*
+- [MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs](https://arxiv.org/abs/2612.06157) — arXiv (2026) · *Benchmarks*
 - [MechAgent: Active Mechanism Falsification for Agentic Cross-Species Medical Reasoning](https://papers.miccai.org/miccai-2026-sat/MedAgent_042.html) — 2026 · *Pathology Agents*
 - [Why Trust Your Agent? Empirical Security Gains from TRiSM-Guided Agentic Workflows in Healthcare](https://arxiv.org/abs/2606.28666) — 2026 · *Safety*
 - [AT-CXR: Uncertainty-Aware Agentic Triage for Chest X-rays](https://arxiv.org/abs/2508.19322) — arXiv (2025) · *Radiology Agents*

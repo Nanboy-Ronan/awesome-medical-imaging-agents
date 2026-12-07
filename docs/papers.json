@@ -17762,5 +17762,123 @@
     ],
     "summary": "LLM agents diagnose structured segmentation errors, state falsifiable hypotheses, and test counterfactual controls inside a frozen nnU-Net pipeline, distilling validated mechanisms into trigger-to-action design rules; the resulting LeanNeXt+ improves over nnU-Net in all 15 evaluated CT/MRI settings, and the loop is compared with random sampling, one-shot LLM generation, and score-selected agent search.",
     "featured": false
+  },
+  {
+    "title": "Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "Ultrasound",
+      "dermoscopy",
+      "Endoscopy",
+      "CXR",
+      "CT"
+    ],
+    "task": [
+      "segmentation",
+      "harness optimization",
+      "tool adaptation"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.05647",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "self-evolving",
+      "harness learning",
+      "out-of-distribution evaluation",
+      "segmentation"
+    ],
+    "summary": "Alternates failure-guided executable harness revisions with supervised updates to a SAM2 mask decoder while keeping the VLM frozen; evolves only on ReasonSeg and tests transfer without medical adaptation on breast ultrasound, dermoscopy, endoscopy, CXR, and abdominal CT segmentation benchmarks.",
+    "featured": false
+  },
+  {
+    "title": "PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology",
+    "year": 2026,
+    "domain": "Pathology",
+    "modality": [
+      "WSI"
+    ],
+    "task": [
+      "streaming assistance",
+      "morphology description",
+      "diagnostic synthesis"
+    ],
+    "agent_type": null,
+    "paper_url": "https://arxiv.org/abs/2611.30167",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "human-in-the-loop",
+      "streaming",
+      "digital pathology",
+      "benchmark"
+    ],
+    "summary": "Keeps slide navigation under pathologist control while a streaming copilot decides when to describe incoming views and synthesizes accumulated evidence; PathStreamBench uses five pathologists' trajectories over 1,791 TCGA slides across ten organs to evaluate response timing, morphology descriptions, and session-level diagnosis.",
+    "featured": false
+  },
+  {
+    "title": "MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": [
+      "CXR"
+    ],
+    "task": [
+      "decision model evaluation",
+      "risk prediction",
+      "calibration"
+    ],
+    "agent_type": null,
+    "paper_url": "https://arxiv.org/abs/2612.05872",
+    "code_url": "https://github.com/byhwhite/MedDM-Bench",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "benchmark",
+      "safety",
+      "evidence conflict",
+      "missing visual evidence"
+    ],
+    "summary": "Links chest radiographs and time-windowed records across 7,515 encounters for 14 finding, risk, and visit-attribute tasks; compares three decision models with six generative VLMs, auditing calibration, missing images, and conflicting reports in direct and text-mediated pipelines.",
+    "featured": false
+  },
+  {
+    "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": null,
+    "task": [
+      "formal verification",
+      "care-plan auditing",
+      "feedback-guided revision"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.06157",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "safety",
+      "formal verification",
+      "synthetic evaluation",
+      "missing evidence"
+    ],
+    "summary": "Compiles four oncology guidelines into 1,861 executable rules and uses a Lean 4 verifier to return missing-evidence and omitted-duty feedback for care-plan revision; evaluates 428 synthetic structured cases, with certification measuring encoded-rule compliance rather than clinical outcomes.",
+    "featured": false
   }
 ]

@@ -19,13 +19,13 @@ For research planning, start with the [20-work comparison and evidence ledger](d
 - [Scope](#scope)
 - [Imaging Domains](#imaging-domains)
   - [Radiology Agents (61)](#radiology-agents-61)
-  - [Pathology Agents (Whole-Slide Imaging · Digital Pathology) (46)](#pathology-agents-whole-slide-imaging--digital-pathology-46)
+  - [Pathology Agents (Whole-Slide Imaging · Digital Pathology) (47)](#pathology-agents-whole-slide-imaging--digital-pathology-47)
   - [Ultrasound Agents (Echocardiography · Robotic Ultrasound) (32)](#ultrasound-agents-echocardiography--robotic-ultrasound-32)
   - [Endoscopy and Surgical Imaging Agents (30)](#endoscopy-and-surgical-imaging-agents-30)
   - [Ophthalmology Agents (18)](#ophthalmology-agents-18)
 - [Cross-Domain Tasks and Representations](#cross-domain-tasks-and-representations)
   - [3D CT / MRI / Volumetric Imaging Agents (44)](#3d-ct--mri--volumetric-imaging-agents-44)
-  - [Segmentation and Annotation Agents (30)](#segmentation-and-annotation-agents-30)
+  - [Segmentation and Annotation Agents (31)](#segmentation-and-annotation-agents-31)
   - [Report Generation Agents (26)](#report-generation-agents-26)
   - [Medical Vision-Language Model (VLM) Agents (46)](#medical-vision-language-model-vlm-agents-46)
 - [Tool-Using and Multi-Agent Frameworks](#tool-using-and-multi-agent-frameworks)
@@ -34,8 +34,8 @@ For research planning, start with the [20-work comparison and evidence ledger](d
   - [Agent Skills and Tool Learning (19)](#agent-skills-and-tool-learning-19)
 - [Benchmarks and Evaluation](#benchmarks-and-evaluation)
   - [Benchmark Overview](#benchmark-overview)
-  - [Benchmark Papers (63)](#benchmark-papers-63)
-  - [Safety, Robustness, and Fairness (47)](#safety-robustness-and-fairness-47)
+  - [Benchmark Papers (64)](#benchmark-papers-64)
+  - [Safety, Robustness, and Fairness (48)](#safety-robustness-and-fairness-48)
 - [Toolboxes](#toolboxes)
 - [Surveys and Position Papers (29)](#surveys-and-position-papers-29)
 - [Related Awesome Lists](#related-awesome-lists)
@@ -50,7 +50,7 @@ Classify each work along four independent axes: **where it is used**, **what it 
 | Browse by | Categories | Entry points |
 |---|---|---|
 | **Application and input** | Radiology, pathology, ultrasound, endoscopy/surgery, ophthalmology; CT/MRI/PET volumes; multimodal inputs | [Imaging domains](#imaging-domains) · [3D imaging](#3d-ct--mri--volumetric-imaging-agents-44) · [Medical VLMs](#medical-vision-language-model-vlm-agents-46) |
-| **Clinical task** | Acquisition and navigation; diagnosis and reasoning; segmentation and annotation; reporting; treatment planning; workflow and simulation | [Segmentation](#segmentation-and-annotation-agents-30) · [Reporting](#report-generation-agents-26) · [Reasoning](#clinical-reasoning-agents-81) · [Workflows](#workflow-and-simulation-agents-64) |
+| **Clinical task** | Acquisition and navigation; diagnosis and reasoning; segmentation and annotation; reporting; treatment planning; workflow and simulation | [Segmentation](#segmentation-and-annotation-agents-31) · [Reporting](#report-generation-agents-26) · [Reasoning](#clinical-reasoning-agents-81) · [Workflows](#workflow-and-simulation-agents-64) |
 | **Agent mechanism** | Tool use, retrieval, multi-agent collaboration, reinforcement learning, human feedback, memory and self-improvement | [Frameworks](#tool-using-and-multi-agent-frameworks) · [Skills](#agent-skills-and-tool-learning-19) · [Mechanism index](docs/themes.md#agent-mechanisms) |
 | **Evaluation and resources** | Task/process evaluation; reliability, safety, fairness and privacy; benchmarks, datasets, tools, foundation models and surveys | [Benchmarks](#benchmarks-and-evaluation) · [Trustworthiness index](docs/themes.md#trustworthiness) · [Datasets](docs/datasets.md) · [Foundation models](docs/foundation-models.md) · [Surveys](#surveys-and-position-papers-29) |
 
@@ -151,10 +151,11 @@ Agents for chest X-ray, CT, MRI, DICOM workflows, radiotherapy planning, and rad
 - [Zero-Shot Large Language Model Agents for Fully Automated Radiotherapy Treatment Planning](https://arxiv.org/abs/2510.11754) - Planning agent automates radiotherapy workflows with iterative plan refinement via zero-shot LLM reasoning (arXiv, 2025).
 - [RadioRAG: Online Retrieval-Augmented Generation for Radiology Question Answering](https://arxiv.org/abs/2407.15621) - Streaming RAG agent that continuously pulls prior studies and reports while answering radiology questions (arXiv, 2024).
 
-### Pathology Agents (Whole-Slide Imaging · Digital Pathology) (46)
+### Pathology Agents (Whole-Slide Imaging · Digital Pathology) (47)
 
 Agents for whole-slide image analysis, digital pathology, pathology reports, and slide navigation.
 
+- [PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167) - Keeps slide navigation under pathologist control while a streaming copilot decides when to describe incoming views and synthesizes accumulated evidence; PathStreamBench uses five pathologists' trajectories over 1,791 TCGA slides across ten organs to evaluate response timing, morphology descriptions, and session-level diagnosis (arXiv, 2026).
 - [Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599) - STAGER separates spatial retrieval, handled by a frozen vision-language retriever, from WSI agent reasoning and supplies teacher guidance at the states the student actually visits before outcome-based GRPO; across five WSI tasks a 9B agent reaches 44.77% macro accuracy (35.25% untuned), comparable to an unadapted 35B agent under the same retrieval interface (arXiv, 2026).
 - [CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology](https://arxiv.org/abs/2612.01018) - Combines hard-coded workflow control with a local LLM that selects three pulmonary cytology tools and checks consistency between classifications and generated findings; routes inconsistent results to expert review and consistent results to routine final review, using 1,059 paired images and descriptions from 279 cases for tool training and system evaluation (arXiv, 2026).
 - [BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents](https://arxiv.org/abs/2611.33935) - Training-free WSI agent updates diagnostic beliefs using reliability-aware observations that discount correlated evidence, guiding where to inspect and when to stop; evaluated on five MultiPathQA tasks, including a comparison with LLM aggregation using identical observations (arXiv, 2026; [Code](https://github.com/bryanwong17/BayesPath)).
@@ -351,10 +352,11 @@ Agents for volumetric CT, MRI, PET, dosimetry, neuroimaging, and multi-organ ima
 - [Multitask radiological modality invariant landmark localization using deep reinforcement learning](https://proceedings.mlr.press/v121/parekh20a.html) - MIDRL trains a 2D agent to localize six anatomical structures across multiparametric MRI sequences and a 3D multi-agent model for four whole-body landmarks, demonstrating shared localization policies across organs and acquisition contrasts (MIDL 2020, 2020).
 - [Multiple Landmark Detection using Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1907.00318) - Collab-DQN shares convolutional representations and experience among agents searching for different anatomical landmarks, exploiting spatial interdependence in brain MRI, cardiac MRI, and fetal brain ultrasound while reducing training cost relative to separate agents (MICCAI 2019, 2019; [Code](https://github.com/thanosvlo/MARL-for-Anatomical-Landmark-Detection)).
 
-### Segmentation and Annotation Agents (30)
+### Segmentation and Annotation Agents (31)
 
 Agents that plan, prompt, refine, or evaluate segmentation and annotation workflows.
 
+- [Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation](https://arxiv.org/abs/2612.05647) - Alternates failure-guided executable harness revisions with supervised updates to a SAM2 mask decoder while keeping the VLM frozen; evolves only on ReasonSeg and tests transfer without medical adaptation on breast ultrasound, dermoscopy, endoscopy, CXR, and abdominal CT segmentation benchmarks (arXiv, 2026).
 - [Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation](https://arxiv.org/abs/2612.04626) - The Yggdrasil platform registers eight AI agents alongside four expert annotators using the same interactive model, guidelines, and tools on 947 targets across CT, cone-beam CT, MRI, and laparoscopic video; the best agent reaches 0.669 Dice versus 0.716 for readers, agent confidence tracks accuracy, and correcting agent masks takes 0.63 of the time needed to annotate from scratch (arXiv, 2026; [Code](https://github.com/AImageLab-zip/yggdrasil4)).
 - [Can AI Design a Better nnU-Net? A Hypothesis-Driven Architecture Discovery Loop from Failures to Design Rules](https://arxiv.org/abs/2611.32384) - LLM agents diagnose structured segmentation errors, state falsifiable hypotheses, and test counterfactual controls inside a frozen nnU-Net pipeline, distilling validated mechanisms into trigger-to-action design rules; the resulting LeanNeXt+ improves over nnU-Net in all 15 evaluated CT/MRI settings, and the loop is compared with random sampling, one-shot LLM generation, and score-selected agent search (arXiv, 2026).
 - [MASTER: Medical Annotation Skills Transferred from Expert Recordings](https://arxiv.org/abs/2612.02289) - Learns executable annotation skills from expert recordings, then operates ITK-SNAP to annotate, inspect, and refine 3D masks; adapts to an unseen target using one demonstration and its reference annotation, with evaluation on seven CT and MRI segmentation tasks without task-specific model retraining (arXiv, 2026).
@@ -675,8 +677,9 @@ Benchmarks with explicit imaging modality and task metadata.
 - [SpatialMed](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents#benchmark-spatialmed) - VQA, 3D spatial reasoning, benchmark for CT.
 - [UltraG-Bench](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents#benchmark-ultrag-bench) - Instruction-guided segmentation, evidence-grounded VQA and report generation for Ultrasound ([Code](https://github.com/zhuqh19/UltraG-Bench)).
 
-### Benchmark Papers (63)
+### Benchmark Papers (64)
 
+- [MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine](https://arxiv.org/abs/2612.05872) - Links chest radiographs and time-windowed records across 7,515 encounters for 14 finding, risk, and visit-attribute tasks; compares three decision models with six generative VLMs, auditing calibration, missing images, and conflicting reports in direct and text-mediated pipelines (arXiv, 2026; [Code](https://github.com/byhwhite/MedDM-Bench)).
 - [MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows](https://arxiv.org/abs/2611.30983) - Provides 15,739 clinical EHR tasks from 17 sources with screenshot-driven mouse-and-keyboard interaction and a paired native-tool interface over the same records; evaluates twelve VLMs and verifies required actions as well as answers, supporting offline and online agent training (arXiv, 2026; [Code](https://github.com/yitong-qiao/MedUIGym)).
 - [MedSkill-E²: Evaluating and Evolving Skills for Medical Agents](https://arxiv.org/abs/2611.34250) - Introduces EBU-Bench across 12 medical task groups to compare autonomous skill use with explicitly guided application of the same skill; EBU-Evolve distills paired execution feedback into revised instructions, with evaluation on unseen tasks within a skill and transfer across models and harnesses (arXiv, 2026).
 - [Diagnostic Accuracy and Navigation Behavior of Vision-Language Model Agents Reading Emergency CT and MRI Examinations](https://arxiv.org/abs/2611.23480) - Retrospective study compares six VLM agents across four viewing strategies on 100 emergency examinations and radiologists on 30 shared cases; free navigation yields lower pooled accuracy than single-request all-slice or key-slice inputs, with persistent early hypotheses and overconfidence (arXiv, 2026).
@@ -741,8 +744,9 @@ Benchmarks with explicit imaging modality and task metadata.
 - [ABRA: Agent Benchmark for Radiology Applications](https://arxiv.org/abs/2605.11224) - First benchmark where agents operate a real DICOM viewer (OHIF + Orthanc) via tool calls, testing end-to-end radiology agent workflows on live imaging software (arXiv, 2026). <a id="start-abra"></a><a id="benchmark-abra"></a>
 - [DeepTumorVQA: A Hierarchical 3D CT Benchmark for Stage-Wise Evaluation of Medical VLMs and Tool-Augmented Agents](https://arxiv.org/abs/2605.09679) - Hierarchical 3D CT tumor VQA benchmark that isolates perception, localization, reasoning, and tool-use failures stage by stage (arXiv, 2026). <a id="benchmark-deeptumorvqa"></a>
 
-### Safety, Robustness, and Fairness (47)
+### Safety, Robustness, and Fairness (48)
 
+- [MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs](https://arxiv.org/abs/2612.06157) - Compiles four oncology guidelines into 1,861 executable rules and uses a Lean 4 verifier to return missing-evidence and omitted-duty feedback for care-plan revision; evaluates 428 synthetic structured cases, with certification measuring encoded-rule compliance rather than clinical outcomes (arXiv, 2026).
 - [MedHarness: A Unified Budgeted Runtime for Reliable Medical Imaging Agents](https://arxiv.org/abs/2611.23501) - Wraps initial imaging predictions in a shared budgeted controller that can stop, inspect more evidence, repair, or reject; evaluates 512 execution cases and failure-enriched stress tests, reporting fewer wrong accepts while explicitly trading acceptance coverage against accuracy (arXiv, 2026; [Code](https://anonymous.4open.science/r/MedHarness-paper-release-A7F3/)).
 - [Where Does Hindsight Enter Clinical Agent Benchmarks? An Audit of Simulators and Case Construction](https://arxiv.org/abs/2611.22241) - HindAudit separates simulator and case-text hindsight channels on 27,489 MIMIC-IV emergency admissions; finds the largest measured effect in retrospective case summaries, while registered simulator tests show little diagnosis-access effect, with the case-text gap bounded by reconstructed presentation-time history (arXiv, 2026).
 - [Seeing Is Not Believing: Counterfactual Lesion Erasure Teaches a Small Medical Vision-Language Agent to Report Only What the Image Shows](https://arxiv.org/abs/2611.13006) - Trains MedScope-4B with lesion-erased and control-edited images in a shared zoom/window tool loop, reducing unsupported findings on internal tests; external sensitivity remains limited, including 0 of 48 pneumothorax films detected on a fresh test (arXiv, 2026; [Code](https://github.com/bhaskargurram-ai/medscope)).
@@ -859,4 +863,4 @@ Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
 - Structured metadata for this list is maintained in [data/papers.yml](data/papers.yml).
 - A machine-readable table view is available in [docs/papers.json](docs/papers.json).
 - Supporting resources: [foundation models](docs/foundation-models.md), [datasets](docs/datasets.md), and the [generated themes index](docs/themes.md).
-- Last updated: 2026-12-04.
+- Last updated: 2026-12-07.
