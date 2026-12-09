@@ -652,6 +652,7 @@ Agents and audits focused specifically on how medical agents acquire, retrieve, 
 - [TARSE: Test-Time Adaptation via Retrieval of Skills and Experience for Reasoning Agents](https://arxiv.org/abs/2603.01241) - Clinical QA agent that aligns reasoning at inference time by retrieving guideline-level clinical skills and prior verified experience traces, verifying each reasoning step before committing (arXiv, 2026).
 - [Empowering Locally Deployable Medical Agent via State Enhanced Logical Skills for FHIR-based Clinical Tasks](https://arxiv.org/abs/2603.06902) - Training-free logical-skill memory improves privacy-preserving local agents on FHIR-based clinical information system tasks (arXiv, 2026).
 - [AgentMD: Empowering Language Agents for Risk Prediction with Large-Scale Clinical Tool Learning](https://www.nature.com/articles/s41467-025-64430-x) - Agent curates and selects validated risk calculators at scale to improve clinical risk prediction (Nature Communications, 2025).
+- [SpecStream](https://specstream.ai) - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 ## Benchmarks and Evaluation
 
