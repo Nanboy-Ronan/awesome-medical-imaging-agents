@@ -17880,5 +17880,182 @@
     ],
     "summary": "Compiles four oncology guidelines into 1,861 executable rules and uses a Lean 4 verifier to return missing-evidence and omitted-duty feedback for care-plan revision; evaluates 428 synthetic structured cases, with certification measuring encoded-rule compliance rather than clinical outcomes.",
     "featured": false
+  },
+  {
+    "title": "SERA: Towards Reliable Medical Image Segmentation through Agentic Error Review",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "CT",
+      "MRI"
+    ],
+    "task": [
+      "segmentation error detection",
+      "error localization",
+      "quality control"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.38016",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "verification",
+      "segmentation",
+      "error review",
+      "3D imaging"
+    ],
+    "summary": "Screens slices for suspected segmentation errors, then uses organ-specific profiles, windowed images, multiplanar views, and measurements to refine and verify error boxes; evaluated on CT and MRI organ masks, producing error type, location, confidence, and supporting evidence rather than corrected segmentations.",
+    "featured": false
+  },
+  {
+    "title": "MARLA: An Autonomous Agent for Medical AI Research and Development",
+    "year": 2026,
+    "domain": "Workflow Simulation",
+    "modality": [
+      "CT",
+      "MRI",
+      "WSI"
+    ],
+    "task": [
+      "research planning",
+      "model development",
+      "workflow supervision"
+    ],
+    "agent_type": [
+      "tool-using",
+      "multi-agent"
+    ],
+    "paper_url": "https://doi.org/10.64898/2026.08.21.26361049",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "medRxiv",
+    "tags": [
+      "AI scientist",
+      "self-evolving",
+      "skill learning",
+      "multimodal research"
+    ],
+    "summary": "Translates clinician research goals into hierarchical, verifiable research loops, coordinates coding agents, diagnoses execution failures, and retains reusable development skills; the December 7 revision evaluates multimodal model development using ADNI, PPMI, TCGA-KIRC, and MIMIC, including CT, MRI, and whole-slide inputs.",
+    "featured": false
+  },
+  {
+    "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": null,
+    "task": [
+      "software engineering evaluation",
+      "scientific correctness"
+    ],
+    "agent_type": null,
+    "paper_url": "https://arxiv.org/abs/2612.01540",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "benchmark",
+      "coding agents",
+      "medical imaging software",
+      "digital pathology",
+      "scientific correctness"
+    ],
+    "summary": "Evaluates 81 feature-level tasks across 33 biomedical repositories and eight programming languages in offline, history-stripped containers; includes 15 imaging and pathology tasks, with scientific test oracles exposing patches that pass local tests yet violate clinical conventions or repository contracts.",
+    "featured": false
+  },
+  {
+    "title": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
+    "year": 2026,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "diffusion MRI analysis",
+      "workflow automation"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.22002",
+    "code_url": "https://github.com/NeuroDMRI/dMRI-Agent",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "diffusion MRI",
+      "3D Slicer",
+      "planning"
+    ],
+    "summary": "Turns natural-language requests into diffusion MRI workflows in 3D Slicer. A planner uses expert protocols to select analysis steps, and an executor runs each stage from preprocessing to connectivity analysis.",
+    "featured": false
+  },
+  {
+    "title": "When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation",
+    "year": 2026,
+    "domain": "Medical VLM",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "lesion localization",
+      "tool use evaluation"
+    ],
+    "agent_type": [
+      "tool-using",
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.19153",
+    "code_url": "https://github.com/liamchalcroft/halo/tree/vlm-env-grpo",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "brain MRI",
+      "Python",
+      "reinforcement learning",
+      "tool ablation"
+    ],
+    "summary": "Tests whether a 4B vision-language agent uses Python outputs to locate lesions on individual MRI slices. Across three training runs, replacing tool outputs with sham results showed no consistent increase in reliance on those outputs after reinforcement learning.",
+    "featured": false
+  },
+  {
+    "title": "HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": [
+      "WSI"
+    ],
+    "task": [
+      "whole-slide navigation",
+      "lesion localization"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.18471",
+    "code_url": "https://github.com/zhibo-liu/histogym",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "benchmark",
+      "digital pathology",
+      "pan and zoom",
+      "observation budget"
+    ],
+    "summary": "Compares six families of slide navigation methods with viewing traces from 19 pathologists on breast cancer lymph node slides. The benchmark counts how many tiles each agent views before it brings a tumor into view at 20× magnification.",
+    "featured": false
   }
 ]
