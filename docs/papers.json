@@ -18057,5 +18057,189 @@
     ],
     "summary": "Compares six families of slide navigation methods with viewing traces from 19 pathologists on breast cancer lymph node slides. The benchmark counts how many tiles each agent views before it brings a tumor into view at 20× magnification.",
     "featured": false
+  },
+  {
+    "title": "Disentangling Policy Design in Task-Driven MRI Acquisition",
+    "year": 2026,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "MRI acquisition"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.37548",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "reinforcement-learning",
+      "fastMRI"
+    ],
+    "summary": "Compares patient-specific and shared sampling policies, reward horizons, and readout geometries for pathology prediction on fastMRI knee and brain scans.",
+    "featured": false
+  },
+  {
+    "title": "MASC: Metal-Aware Sampling and Correction via Reinforcement Learning for Accelerated MRI",
+    "year": 2026,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "MRI acquisition"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://proceedings.mlr.press/v315/lu26a.html",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "MIDL",
+    "tags": [
+      "reinforcement-learning",
+      "metal artifact reduction"
+    ],
+    "summary": "A PPO agent selects k-space lines while a U-Net learns to correct metal artifacts using paired simulations of MRI phantoms with and without implants.",
+    "featured": false
+  },
+  {
+    "title": "Stochastic Planner-Actor-Critic for Unsupervised Deformable Image Registration",
+    "year": 2022,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI",
+      "CT"
+    ],
+    "task": [
+      "image registration"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2112.07415",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "AAAI",
+    "tags": [
+      "reinforcement-learning",
+      "deformable registration"
+    ],
+    "summary": "A planner guides an actor that repeatedly warps the moving image to match a reference, with tests on 2D brain MRI and 3D porcine liver CT.",
+    "featured": false
+  },
+  {
+    "title": "Active MR k-space Sampling with Reinforcement Learning",
+    "year": 2020,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "MRI acquisition"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2007.10469",
+    "code_url": "https://github.com/facebookresearch/active-mri-acquisition",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "MICCAI",
+    "tags": [
+      "reinforcement-learning",
+      "k-space sampling"
+    ],
+    "summary": "An agent learns which k-space measurements to acquire next for knee MRI while keeping the reconstruction model fixed.",
+    "featured": false
+  },
+  {
+    "title": "Robust Multimodal Image Registration Using Deep Recurrent Reinforcement Learning",
+    "year": 2018,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI",
+      "CT"
+    ],
+    "task": [
+      "image registration"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2002.03733",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "ACCV",
+    "tags": [
+      "reinforcement-learning",
+      "multimodal registration"
+    ],
+    "summary": "A recurrent agent uses a policy network, a value estimate, and lookahead search to align paired MR and CT images.",
+    "featured": false
+  },
+  {
+    "title": "VesNet-RL: Simulation-based Reinforcement Learning for Real-World US Probe Navigation",
+    "year": 2022,
+    "domain": "Ultrasound",
+    "modality": [
+      "ultrasound"
+    ],
+    "task": [
+      "probe navigation"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2205.06676",
+    "code_url": "https://github.com/yuan-12138/VesNet-RL",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "IEEE RA-L",
+    "tags": [
+      "reinforcement-learning",
+      "vascular ultrasound"
+    ],
+    "summary": "An agent trained on simulated vessel masks steers the probe toward a longitudinal view and uses vessel geometry to decide when to stop.",
+    "featured": false
+  },
+  {
+    "title": "Autonomous Navigation of an Ultrasound Probe Towards Standard Scan Planes with Deep Reinforcement Learning",
+    "year": 2021,
+    "domain": "Ultrasound",
+    "modality": [
+      "ultrasound"
+    ],
+    "task": [
+      "probe navigation"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2103.00718",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "ICRA",
+    "tags": [
+      "reinforcement-learning",
+      "spinal ultrasound"
+    ],
+    "summary": "An agent adjusts a virtual probe in six degrees of freedom using image feedback and a confidence measure to find standard views in simulated spine scans.",
+    "featured": false
   }
 ]
