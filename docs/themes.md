@@ -10,9 +10,9 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 
 - [Agent Mechanisms](#agent-mechanisms)
   - [RAG and Retrieval (74)](#rag-and-retrieval-74)
-  - [Multi-Agent Collaboration (190)](#multi-agent-collaboration-190)
-  - [Reinforcement Learning (71)](#reinforcement-learning-71)
-  - [Human-in-the-Loop (39)](#human-in-the-loop-39)
+  - [Multi-Agent Collaboration (192)](#multi-agent-collaboration-192)
+  - [Reinforcement Learning (78)](#reinforcement-learning-78)
+  - [Human-in-the-Loop (40)](#human-in-the-loop-40)
   - [Self-Evolving and Self-Improving Agents (42)](#self-evolving-and-self-improving-agents-42)
 - [Trustworthiness](#trustworthiness)
   - [Fairness and Bias (8)](#fairness-and-bias-8)
@@ -99,7 +99,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [RadioRAG: Online Retrieval-Augmented Generation for Radiology Question Answering](https://arxiv.org/abs/2407.15621) — arXiv (2024) · *Radiology Agents*
 - [Hybrid Retrieval-Generation Reinforced Agent for Medical Image Report Generation](http://arxiv.org/abs/1805.08298) — arXiv (2018) · *Report Generation Agents*
 
-### Multi-Agent Collaboration (190)
+### Multi-Agent Collaboration (192)
 
 - [XrayClaw: Cooperative-Competitive Multi-Agent Alignment for Trustworthy Chest X-ray Diagnosis](https://arxiv.org/abs/2604.02695) — arXiv (2026) · *Radiology Agents*
 - [LAMMI-Pathology: A Tool-Centric Bottom-Up LVLM-Agent Framework for Molecularly Informed Medical Intelligence in Pathology](https://arxiv.org/abs/2602.18773) — arXiv (2026) · *Pathology Agents*
@@ -278,6 +278,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [mAIstro: An Open-Source Multi-Agentic System for Automated End-to-End Development of Radiomics and Deep Learning Models for Medical Imaging](https://arxiv.org/abs/2505.03785) — European Journal of Radiology: Artificial Intelligence (2025) · *Workflow Agents*
 - [Trustworthy Multimodal AI Agents for Early Breast Cancer Detection and Clinical Decision Support](https://doi.org/10.3390/engproc2025112052) — Eng. Proc. (ICATH 2025) (2025) · *Radiology Agents*
 - [MRGAgents: A Multi-Agent Framework for Improved Medical Report Generation with Med-LVLMs](https://arxiv.org/abs/2505.18530) — arXiv (2025) · *Report Generation Agents*
+- [CataractSurg-80K: Knowledge-Driven Benchmarking for Structured Reasoning in Ophthalmic Surgery Planning](https://arxiv.org/abs/2508.20014) — arXiv (2025) · *Benchmarks*
 - [MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning](https://aclanthology.org/2024.findings-acl.33.pdf) — Findings of ACL 2024 (2024) · *Clinical Reasoning Agents*
 - [MDAgents: An Adaptive Collaboration of LLMs for Medical Decision-Making](https://proceedings.neurips.cc/paper_files/paper/2024/file/90d1fc07f46e31387978b88e7e057a31-Paper-Conference.pdf) — NeurIPS 2024 (2024) · *Clinical Reasoning Agents*
 - [Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents](https://arxiv.org/pdf/2405.02957) — arXiv (2024) · *Workflow Agents*
@@ -287,12 +288,13 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Multi-Target Landmark Detection with Incomplete Images via Reinforcement Learning and Shape Prior](https://arxiv.org/abs/2301.05392) — arXiv (2023) · *3D Imaging Agents*
 - [Multi-agent Searching System for Medical Information](http://arxiv.org/abs/2203.12465) — arXiv (2022) · *Clinical Reasoning Agents*
 - [Image-Guided Navigation of a Robotic Ultrasound Probe for Autonomous Spinal Sonography Using a Shadow-aware Dual-Agent Framework](http://arxiv.org/abs/2111.02167) — arXiv (2021) · *Ultrasound Agents*
+- [Boundary-Aware Supervoxel-Level Iteratively Refined Interactive 3D Image Segmentation With Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2303.10692) — IEEE Transactions on Medical Imaging (2021) · *Segmentation Agents*
 - [Iteratively-Refined Interactive 3D Medical Image Segmentation with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1911.10334) — CVPR (2020) · *Segmentation Agents*
 - [Communicative Reinforcement Learning Agents for Landmark Detection in Brain Images](https://arxiv.org/abs/2008.08055) — MICCAI 2020 MLCN workshop (2020) · *3D Imaging Agents*
 - [Multitask radiological modality invariant landmark localization using deep reinforcement learning](https://proceedings.mlr.press/v121/parekh20a.html) — MIDL 2020 (2020) · *3D Imaging Agents*
 - [Multiple Landmark Detection using Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1907.00318) — MICCAI 2019 (2019) · *3D Imaging Agents*
 
-### Reinforcement Learning (71)
+### Reinforcement Learning (78)
 
 - [Anatomical Landmark-Guided Deep Reinforcement Learning for Autonomous Gastric Navigation](https://arxiv.org/abs/2605.08269) — arXiv (2026) · *Endoscopy Agents*
 - [Reinforcement Learning for Follow-the-Leader Robotic Endoscopic Navigation via Synthetic Data](https://arxiv.org/abs/2601.02798) — arXiv (2026) · *Endoscopy Agents*
@@ -336,6 +338,8 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599) — arXiv (2026) · *Pathology Agents*
 - [Disentangling Policy Design in Task-Driven MRI Acquisition](https://arxiv.org/abs/2611.37548) — arXiv (2026) · *3D Imaging Agents*
 - [MASC: Metal-Aware Sampling and Correction via Reinforcement Learning for Accelerated MRI](https://proceedings.mlr.press/v315/lu26a.html) — MIDL (2026) · *3D Imaging Agents*
+- [Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration](https://arxiv.org/abs/2612.24837) — arXiv (2026) · *Pathology Agents*
+- [JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology](https://arxiv.org/abs/2611.28766) — arXiv (2026) · *Pathology Agents*
 - [BiliVLA: Scene-Aware Vision-Language-Action Model with Reinforcement Learning for Autonomous Biliary Endoscopic Navigation](https://arxiv.org/abs/2606.23531) — 2026 · *Endoscopy Agents*
 - [Task-Based CT Protocol Optimization Using Reinforcement Learning and Virtual Imaging Trials](https://arxiv.org/abs/2609.13309) — 2026 · *3D Imaging Agents*
 - [When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation](https://arxiv.org/abs/2612.19153) — 2026 · *Medical VLM Agents*
@@ -354,19 +358,24 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [HistoGym: A Reinforcement Learning Environment for Histopathological Image Analysis](https://arxiv.org/abs/2408.08847) — arXiv (2024) · *Benchmarks*
 - [Optimizing Efficiency and Effectiveness in Sequential Prompt Strategy for SAM using Reinforcement Learning](https://papers.miccai.org/miccai-2024/579-Paper1442.html) — MICCAI 2024 (2024) · *Segmentation Agents*
 - [Multi-Target Landmark Detection with Incomplete Images via Reinforcement Learning and Shape Prior](https://arxiv.org/abs/2301.05392) — arXiv (2023) · *3D Imaging Agents*
+- [RLogist: Fast Observation Strategy on Whole-slide Images with Deep Reinforcement Learning](https://arxiv.org/abs/2212.01737) — AAAI (2023) · *Pathology Agents*
 - [Agent with Tangent-based Formulation and Anatomical Perception for Standard Plane Localization in 3D Ultrasound](https://arxiv.org/abs/2207.00475) — MICCAI 2022 (2022) · *Ultrasound Agents*
 - [Stochastic Planner-Actor-Critic for Unsupervised Deformable Image Registration](https://arxiv.org/abs/2112.07415) — AAAI (2022) · *3D Imaging Agents*
 - [VesNet-RL: Simulation-based Reinforcement Learning for Real-World US Probe Navigation](https://arxiv.org/abs/2205.06676) — IEEE RA-L (2022) · *Ultrasound Agents*
+- [A Deep Reinforcement Learning Framework for Rapid Diagnosis of Whole Slide Pathological Images](https://arxiv.org/abs/2205.02850) — arXiv (2022) · *Pathology Agents*
+- [Automatic Detection of the Retina in Optical Coherence Tomography using Deep Q Learning](https://eurasip.org/Proceedings/Eusipco/Eusipco2022/pdfs/0001333.pdf) — EUSIPCO (2022) · *Ophthalmology Agents*
 - [Agent with Warm Start and Adaptive Dynamic Termination for Plane Localization in 3D Ultrasound](https://arxiv.org/abs/2103.14502) — IEEE Transactions on Medical Imaging (2021) · *Ultrasound Agents*
 - [Autonomous Navigation of an Ultrasound Probe Towards Standard Scan Planes with Deep Reinforcement Learning](https://arxiv.org/abs/2103.00718) — ICRA (2021) · *Ultrasound Agents*
+- [Boundary-Aware Supervoxel-Level Iteratively Refined Interactive 3D Image Segmentation With Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2303.10692) — IEEE Transactions on Medical Imaging (2021) · *Segmentation Agents*
 - [Iteratively-Refined Interactive 3D Medical Image Segmentation with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1911.10334) — CVPR (2020) · *Segmentation Agents*
 - [Communicative Reinforcement Learning Agents for Landmark Detection in Brain Images](https://arxiv.org/abs/2008.08055) — MICCAI 2020 MLCN workshop (2020) · *3D Imaging Agents*
 - [Multitask radiological modality invariant landmark localization using deep reinforcement learning](https://proceedings.mlr.press/v121/parekh20a.html) — MIDL 2020 (2020) · *3D Imaging Agents*
 - [Active MR k-space Sampling with Reinforcement Learning](https://arxiv.org/abs/2007.10469) — MICCAI (2020) · *3D Imaging Agents*
+- [Selecting Regions of Interest in Large Multi-Scale Images for Cancer Pathology](https://arxiv.org/abs/2007.01866) — arXiv (2020) · *Pathology Agents*
 - [Multiple Landmark Detection using Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1907.00318) — MICCAI 2019 (2019) · *3D Imaging Agents*
 - [Robust Multimodal Image Registration Using Deep Recurrent Reinforcement Learning](https://arxiv.org/abs/2002.03733) — ACCV (2018) · *3D Imaging Agents*
 
-### Human-in-the-Loop (39)
+### Human-in-the-Loop (40)
 
 - [MedSAM-Agent: Empowering Interactive Medical Image Segmentation with Multi-turn Agentic Reinforcement Learning](https://arxiv.org/abs/2602.03320) — arXiv (2026) · *Segmentation Agents*
 - [MedClarify: An information-seeking AI agent for medical diagnosis with case-specific follow-up questions](https://arxiv.org/abs/2602.17308) — arXiv (2026) · *Clinical Reasoning Agents*
@@ -406,6 +415,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [A co-evolving agentic AI system for medical imaging analysis](https://arxiv.org/abs/2509.20279) — arXiv (2025) · *Workflow Agents*
 - [Optimizing Efficiency and Effectiveness in Sequential Prompt Strategy for SAM using Reinforcement Learning](https://papers.miccai.org/miccai-2024/579-Paper1442.html) — MICCAI 2024 (2024) · *Segmentation Agents*
 - [ChatCAD+: Towards a Universal and Reliable Interactive CAD using LLMs](https://arxiv.org/abs/2305.15964) — arXiv (2023) · *Medical VLM Agents*
+- [Boundary-Aware Supervoxel-Level Iteratively Refined Interactive 3D Image Segmentation With Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2303.10692) — IEEE Transactions on Medical Imaging (2021) · *Segmentation Agents*
 - [Iteratively-Refined Interactive 3D Medical Image Segmentation with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1911.10334) — CVPR (2020) · *Segmentation Agents*
 
 ### Self-Evolving and Self-Improving Agents (42)

@@ -15331,3 +15331,213 @@ papers:
     - spinal ultrasound
     summary: An agent adjusts a virtual probe in six degrees of freedom using image feedback and a confidence measure to find standard views in simulated spine scans.
     featured: false
+
+  - title: 'Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration'
+    year: 2026
+    domain: Pathology
+    modality:
+    - WSI
+    task:
+    - region navigation
+    - visual question answering
+    agent_type:
+    - tool-using
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2612.24837
+    code_url: https://github.com/HCOOH46/WholeSight
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: arXiv
+    tags:
+    - reinforcement-learning
+    - WholeSight
+    - multi-scale reasoning
+    summary: WholeSight uses each new slide view to decide where to zoom next, a strategy the authors compare with planning all inspections in advance.
+    featured: false
+
+  - title: 'JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology'
+    year: 2026
+    domain: Pathology
+    modality:
+    - WSI
+    task:
+    - whole-slide navigation
+    - visual question answering
+    - lesion localization
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2611.28766
+    code_url: https://github.com/yonghongwu/JevNavAgent
+    project_url: null
+    dataset_url: https://huggingface.co/datasets/renyimen/JevNavAgent
+    benchmark_url: null
+    venue: arXiv
+    tags:
+    - reinforcement-learning
+    - stopping policy
+    - CAMELYON16
+    summary: JevNavAgent scores where to look next, whether to stop, and how to answer in one forward pass per step, using rewards for finding and stopping within metastatic regions.
+    featured: false
+
+  - title: 'RLogist: Fast Observation Strategy on Whole-slide Images with Deep Reinforcement Learning'
+    year: 2023
+    domain: Pathology
+    modality:
+    - WSI
+    task:
+    - region navigation
+    - metastasis detection
+    - cancer subtyping
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2212.01737
+    code_url: https://github.com/tencent-ailab/RLogist
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: AAAI
+    tags:
+    - reinforcement-learning
+    - multi-scale imaging
+    summary: An agent selects regions for closer inspection across magnifications to detect lymph node metastases and distinguish lung cancer subtypes.
+    featured: false
+
+  - title: A Deep Reinforcement Learning Framework for Rapid Diagnosis of Whole Slide Pathological Images
+    year: 2022
+    domain: Pathology
+    modality:
+    - WSI
+    task:
+    - region navigation
+    - classification
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2205.02850
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: arXiv
+    tags:
+    - reinforcement-learning
+    - weak supervision
+    - dermatopathology
+    summary: A search policy uses views at several magnifications to choose the next field of view while a separate classifier distinguishes melanoma from benign nevi.
+    featured: false
+
+  - title: Selecting Regions of Interest in Large Multi-Scale Images for Cancer Pathology
+    year: 2020
+    domain: Pathology
+    modality:
+    - WSI
+    task:
+    - region localization
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2007.01866
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: arXiv
+    tags:
+    - reinforcement-learning
+    - beam search
+    - liver cancer
+    summary: Compares reinforcement learning and beam search for progressively zooming in on regions of interest in liver slides with hepatocellular carcinoma or cholangiocarcinoma.
+    featured: false
+
+  - title: Automatic Detection of the Retina in Optical Coherence Tomography using Deep Q Learning
+    year: 2022
+    domain: Ophthalmology
+    modality:
+    - OCT
+    task:
+    - retinal localization
+    agent_type:
+    - RL-trained
+    paper_url: https://eurasip.org/Proceedings/Eusipco/Eusipco2022/pdfs/0001333.pdf
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: EUSIPCO
+    tags:
+    - reinforcement-learning
+    - deep Q-learning
+    - bounding box
+    summary: A deep Q-learning agent reshapes a bounding box step by step to locate the retina in OCT B-scans, with evaluation on 100 test images.
+    featured: false
+
+  - title: Boundary-Aware Supervoxel-Level Iteratively Refined Interactive 3D Image Segmentation With Multi-Agent Reinforcement Learning
+    year: 2021
+    domain: Segmentation
+    modality:
+    - MRI
+    task:
+    - interactive segmentation
+    - mask refinement
+    agent_type:
+    - multi-agent
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2303.10692
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: IEEE Transactions on Medical Imaging
+    tags:
+    - multi-agent
+    - reinforcement-learning
+    - human-in-the-loop
+    - BS-IRIS
+    summary: BS-IRIS uses clicks on supervoxels to guide voxel agents that share a policy and receive extra reward for correcting boundaries in brain tumor, cardiac, and prostate MRI masks.
+    featured: false
+
+  - title: 'EviPathBench: Benchmarking Evidence Acquisition and Reasoning in Vision-Language Models for Whole-Slide Pathology'
+    year: 2026
+    domain: Benchmark
+    modality:
+    - WSI
+    task:
+    - evidence acquisition
+    - region localization
+    - multi-scale reasoning
+    agent_type: null
+    paper_url: https://arxiv.org/abs/2607.19261
+    code_url: https://github.com/dankaiii/EviPathBench
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: arXiv
+    tags:
+    - computational pathology
+    - whole-slide navigation
+    summary: Separates finding diagnostic regions from reasoning over supplied evidence across magnifications. The public code covers a 600-slide subset and omits the autonomous exploration task.
+    featured: false
+
+  - title: 'CataractSurg-80K: Knowledge-Driven Benchmarking for Structured Reasoning in Ophthalmic Surgery Planning'
+    year: 2025
+    domain: Benchmark
+    modality:
+    - OCT reports
+    - corneal topography reports
+    task:
+    - surgical planning
+    - clinical reasoning
+    - report extraction
+    agent_type:
+    - multi-agent
+    paper_url: https://arxiv.org/abs/2508.20014
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: arXiv
+    tags:
+    - multi-agent
+    - ophthalmology
+    - cataract surgery
+    summary: Specialist agents extract findings from OCT and corneal topography reports for a benchmark that tests intraocular lens selection and surgical risk assessment.
+    featured: false
