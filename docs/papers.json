@@ -18495,5 +18495,326 @@
     ],
     "summary": "Specialist agents extract findings from OCT and corneal topography reports for a benchmark that tests intraocular lens selection and surgical risk assessment.",
     "featured": false
+  },
+  {
+    "title": "Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI",
+    "year": 2026,
+    "domain": "Radiology",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "pancreatic cyst assessment",
+      "anatomical measurement",
+      "report generation"
+    ],
+    "agent_type": [
+      "multi-agent",
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.26279",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "multi-agent",
+      "tool-use",
+      "evidence verification"
+    ],
+    "summary": "PanAgent plans cyst and duct measurements on abdominal MRI, checks the resulting segmentations, and can replan before drafting a report with image evidence and guideline citations.",
+    "featured": false
+  },
+  {
+    "title": "FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs",
+    "year": 2026,
+    "domain": "Pathology",
+    "modality": [
+      "WSI"
+    ],
+    "task": [
+      "visual question answering",
+      "lesion measurement",
+      "segmentation"
+    ],
+    "agent_type": [
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.14475",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "tool-use",
+      "visual programming",
+      "evidence grounding"
+    ],
+    "summary": "Translates a whole-slide query into an executable program, verifies candidate regions with vision tools, and returns an answer with a supporting mask. NodeGround scores both the answer and its pixel-level evidence.",
+    "featured": false
+  },
+  {
+    "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
+    "year": 2026,
+    "domain": "Ultrasound",
+    "modality": [
+      "ultrasound"
+    ],
+    "task": [
+      "robotic acquisition",
+      "thyroid nodule assessment",
+      "report generation"
+    ],
+    "agent_type": [
+      "multi-agent",
+      "tool-using",
+      "RAG"
+    ],
+    "paper_url": "https://www.nature.com/articles/s41551-026-01856-8",
+    "code_url": "https://github.com/MedAI-UAIX/IS-MAN",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Nature Biomedical Engineering",
+    "tags": [
+      "multi-agent",
+      "RAG",
+      "robotic ultrasound",
+      "prospective evaluation"
+    ],
+    "summary": "IS-MAN combines adaptive probe control with specialist agents for scan planning, interpretation, and reporting. A two-center prospective randomized crossover study compared its supervised thyroid workflow with examinations by senior and junior radiologists.",
+    "featured": false
+  },
+  {
+    "title": "From Freehand Demonstrations to Autonomous Robotic Ultrasound: An Anatomy-Anchored Learning Framework",
+    "year": 2026,
+    "domain": "Ultrasound",
+    "modality": [
+      "ultrasound"
+    ],
+    "task": [
+      "robotic acquisition",
+      "probe navigation"
+    ],
+    "agent_type": [
+      "imitation learning"
+    ],
+    "paper_url": "https://arxiv.org/abs/2610.32525",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "robotic ultrasound",
+      "imitation learning",
+      "cross-robot transfer"
+    ],
+    "summary": "Learns probe navigation from freehand scans using anatomy-relative poses, ultrasound images, probe-mounted camera views, and contact forces. Evaluates standard-plane acquisition and radial artery sweeps on 16 unseen participants.",
+    "featured": false
+  },
+  {
+    "title": "Action-Conditioned World Model for Goal Plane Guidance in Robotic Neck Ultrasound",
+    "year": 2026,
+    "domain": "Ultrasound",
+    "modality": [
+      "ultrasound"
+    ],
+    "task": [
+      "probe navigation",
+      "standard-plane acquisition"
+    ],
+    "agent_type": [
+      "model-based policy learning"
+    ],
+    "paper_url": "https://arxiv.org/abs/2607.21918",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "world model",
+      "robotic ultrasound",
+      "closed-loop control"
+    ],
+    "summary": "Uses a diffusion world model to predict how probe movement changes the ultrasound image and to supply rewards for training a navigation policy. Closed-loop experiments reported 70% success for carotid guidance and 65% for thyroid guidance.",
+    "featured": false
+  },
+  {
+    "title": "PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "CT",
+      "MRI"
+    ],
+    "task": [
+      "few-shot segmentation",
+      "mask verification"
+    ],
+    "agent_type": [
+      "multi-agent"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.10922",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "multi-agent",
+      "few-shot",
+      "iterative refinement"
+    ],
+    "summary": "Four agents select a slice, localize the target, segment it, and verify the mask. The verifier can trigger corrections. Evaluation covers 11 abdominal and cardiac CT and MRI segmentation tasks.",
+    "featured": false
+  },
+  {
+    "title": "Decoupling Perception from Generation for Agentic 3D CT Report Generation",
+    "year": 2026,
+    "domain": "Report Generation",
+    "modality": [
+      "CT"
+    ],
+    "task": [
+      "report generation",
+      "visual question answering"
+    ],
+    "agent_type": [
+      "RL-trained",
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2611.29167",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "reinforcement-learning",
+      "tool-use",
+      "evidence grounding"
+    ],
+    "summary": "A reinforcement-trained agent queries Rad-VL-JEPA for findings and attributes in a chest CT volume. A separate editor uses that evidence to produce the report.",
+    "featured": false
+  },
+  {
+    "title": "CoTaP: Co-Evolving Tools and Policy for Medical VLM Agents",
+    "year": 2026,
+    "domain": "Workflow Simulation",
+    "modality": [
+      "fundus photography",
+      "OCT",
+      "ultra-widefield retinal imaging",
+      "CXR"
+    ],
+    "task": [
+      "tool learning",
+      "diagnostic reasoning"
+    ],
+    "agent_type": [
+      "RL-trained",
+      "tool-using"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.09415",
+    "code_url": "https://github.com/NanxuGong/CoTaP",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "reinforcement-learning",
+      "tool-use",
+      "self-evolving",
+      "reliability"
+    ],
+    "summary": "Updates a medical VLM policy and its tool library together during reinforcement learning. On diabetic retinopathy questions where the grading tool was wrong, CoTaP adopted the wrong grade 36.2% of the time, compared with 65.4% for the untrained agent.",
+    "featured": false
+  },
+  {
+    "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "benchmarking",
+      "longitudinal comparison",
+      "report generation"
+    ],
+    "agent_type": null,
+    "paper_url": "https://arxiv.org/abs/2612.27086",
+    "code_url": null,
+    "project_url": "https://lanqz7766.github.io/BrainTRACE-v2/",
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "benchmark",
+      "tool-use",
+      "longitudinal imaging"
+    ],
+    "summary": "Tests brain MRI interpretation with 10,262 single-step questions and 35 full readings across visits. Compares slice-based VLMs and agents with 3D access against BrainReader, which provides 18 specialist tools and 25 reading skills.",
+    "featured": false
+  },
+  {
+    "title": "MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": [
+      "X-ray"
+    ],
+    "task": [
+      "benchmarking",
+      "musculoskeletal assessment",
+      "abstention"
+    ],
+    "agent_type": null,
+    "paper_url": "https://arxiv.org/abs/2612.16092",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "benchmark",
+      "tool-use",
+      "uncertainty",
+      "process evaluation"
+    ],
+    "summary": "Scores tool routing, localization, measurement, evidence integration, and abstention on upper-extremity radiographs. Includes 18,351 question–answer pairs, of which 574 were selected for a harder evaluation set.",
+    "featured": false
+  },
+  {
+    "title": "SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos",
+    "year": 2026,
+    "domain": "Benchmark",
+    "modality": [
+      "surgical video"
+    ],
+    "task": [
+      "benchmarking",
+      "temporal localization",
+      "surgical scene understanding"
+    ],
+    "agent_type": null,
+    "paper_url": "https://arxiv.org/abs/2612.06609",
+    "code_url": "https://github.com/Tajamul21/SURGENT",
+    "project_url": "https://tajamul21.github.io/SURGENT/",
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "benchmark",
+      "tool-use",
+      "process evaluation",
+      "cataract surgery"
+    ],
+    "summary": "Provides 1,905 tasks across 537 cataract surgery videos, each with a clinician-verified sequence of tool calls. Evaluates intermediate actions, final answers, and whether the cited video evidence supports the surgical reasoning.",
+    "featured": false
   }
 ]
