@@ -15542,6 +15542,268 @@ papers:
     summary: Specialist agents extract findings from OCT and corneal topography reports for a benchmark that tests intraocular lens selection and surgical risk assessment.
     featured: false
 
+  - title: 'Clinician-AI Collaboration in Endovascular Neurointerventions: In-Vitro User Study of Copilot Assistance Modes for Robotic Navigation Across the Autonomy Spectrum'
+    year: 2026
+    domain: Radiology
+    modality:
+    - fluoroscopy
+    task:
+    - guidewire navigation
+    - shared control
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2611.03446
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: arXiv
+    tags:
+    - reinforcement-learning
+    - human-in-the-loop
+    - vascular phantom
+    - interventional radiology
+    summary: Compares six ways to control a guidewire in a vascular phantom with 11 experts and two students. Several shared control modes achieved 92–97% navigation success, compared with 23% for full autonomy and 100% for manual navigation.
+    featured: false
+
+  - title: Autonomous Robotic Navigation for Endovascular Brain-Computer Interface Access
+    year: 2026
+    domain: Radiology
+    modality:
+    - fluoroscopy
+    task:
+    - endovascular navigation
+    - failure prediction
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2610.03537
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: arXiv
+    tags:
+    - reinforcement-learning
+    - cerebral veins
+    - brain-computer interface
+    - sim-to-real transfer
+    summary: Tests two policies for navigating cerebral veins across 1,000 simulated episodes and 20 fluoroscopy-guided bench runs, with separate models trained to predict navigation failures.
+    featured: false
+
+  - title: Toward Safe Autonomous Robotic Endovascular Interventions using World Models
+    year: 2026
+    domain: Radiology
+    modality:
+    - fluoroscopy
+    task:
+    - endovascular navigation
+    - action planning
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2604.20151
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: IROS
+    tags:
+    - reinforcement-learning
+    - world model
+    - interventional radiology
+    - vascular phantom
+    summary: A world model plans device movements from tracked tip positions. In fluoroscopy-guided phantom tests, it followed more direct paths than a Soft Actor-Critic policy but took longer to reach the target.
+    featured: false
+
+  - title: Deep Reinforcement Learning for Active Breast Lesion Detection from DCE-MRI
+    year: 2017
+    domain: Radiology
+    modality:
+    - MRI
+    task:
+    - lesion detection
+    - localization
+    agent_type:
+    - RL-trained
+    paper_url: https://cs.adelaide.edu.au/~gabriel/DRL_maicasEtAl.pdf
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: MICCAI
+    tags:
+    - reinforcement-learning
+    - breast MRI
+    - DCE-MRI
+    - deep Q-learning
+    summary: A deep Q-learning agent shifts and resizes a 3D bounding box to locate breast lesions in a study of 117 contrast-enhanced MRI volumes.
+    featured: false
+
+  - title: 'ColoACT: Multi-Cue Action Chunking for Smooth Autonomous Colon Navigation on a Self-Propelled Endoscopic Robot'
+    year: 2026
+    domain: Endoscopy
+    modality:
+    - colonoscopy
+    task:
+    - robotic navigation
+    - autonomous control
+    agent_type:
+    - embodied agent
+    paper_url: https://arxiv.org/abs/2610.01258
+    code_url: https://github.com/Adamhu1/ColoACT_code
+    project_url: https://adamhu1.github.io/ColoACT/
+    dataset_url: null
+    benchmark_url: null
+    venue: IROS
+    tags:
+    - action chunking
+    - depth estimation
+    - ex vivo
+    summary: ColoACT combines endoscopic video with estimated depth and surface cues to predict overlapping sequences of steering commands, tested in excised porcine colons.
+    featured: false
+
+  - title: Safe Navigation for Robotic Digestive Endoscopy via Human Intervention-based Reinforcement Learning
+    year: 2025
+    domain: Endoscopy
+    modality:
+    - endoscopy
+    task:
+    - robotic navigation
+    - collision avoidance
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2409.15688
+    code_url: null
+    project_url: https://tokymin.github.io/hirde.index/
+    dataset_url: null
+    benchmark_url: null
+    venue: Expert Systems with Applications
+    tags:
+    - reinforcement-learning
+    - human-in-the-loop
+    - HI-PPO
+    - simulation
+    summary: HI-PPO lets a human take over when a simulated endoscope gets stuck and uses the corrections to shape rewards and guide subsequent actions.
+    featured: false
+
+  - title: 'BronchoCopilot: Towards Autonomous Robotic Bronchoscopy via Multimodal Reinforcement Learning'
+    year: 2024
+    domain: Endoscopy
+    modality:
+    - bronchoscopy
+    task:
+    - robotic navigation
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2403.01483
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: IROS
+    tags:
+    - reinforcement-learning
+    - sensor fusion
+    - simulation
+    summary: BronchoCopilot combines camera images with estimates of robot pose to steer a simulated bronchoscope into fifth-generation airways.
+    featured: false
+
+  - title: Constrained Reinforcement Learning and Formal Verification for Safe Colonoscopy Navigation
+    year: 2023
+    domain: Endoscopy
+    modality:
+    - colonoscopy
+    task:
+    - robotic navigation
+    - policy verification
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2303.03207
+    code_url: null
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: IROS
+    tags:
+    - reinforcement-learning
+    - safety
+    - formal verification
+    - simulation
+    summary: Trains navigation policies in virtual colonoscopy and checks four steering constraints that use image brightness to identify nearby colon walls.
+    featured: false
+
+  - title: 'Colonoscopy Navigation using End-to-End Deep Visuomotor Control: A User Study'
+    year: 2022
+    domain: Endoscopy
+    modality:
+    - colonoscopy
+    task:
+    - robotic navigation
+    - human supervision
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2206.15086
+    code_url: https://github.com/Ameyapores/DVC
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: IROS
+    tags:
+    - reinforcement-learning
+    - human-in-the-loop
+    - visuomotor control
+    - simulation
+    summary: Maps endoscopic images to steering commands in a simulator, comparing navigation with 20 expert endoscopists and studying how 20 novices supervise the controller.
+    featured: false
+
+  - title: 'ARCGym: Benchmarking Deep Reinforcement Learning in Autonomous Robotic Colonoscopy'
+    year: 2026
+    domain: Benchmark
+    modality:
+    - colonoscopy
+    - CT
+    task:
+    - robotic navigation
+    - policy evaluation
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2609.22803
+    code_url: https://github.com/bentferrari/IRE_ARCGym
+    project_url: null
+    dataset_url: null
+    benchmark_url: null
+    venue: IEEE RA-L
+    tags:
+    - reinforcement-learning
+    - simulation
+    - deformable anatomy
+    - robotic colonoscopy
+    summary: ARCGym compares image-guided navigation with magnetic tip steering and proximal insertion in five deformable colon models reconstructed from CT scans.
+    featured: false
+
+  - title: Learning-Based Autonomous Navigation, Benchmark Environments and Simulation Framework for Endovascular Interventions
+    year: 2025
+    domain: Benchmark
+    modality:
+    - fluoroscopy
+    task:
+    - endovascular navigation
+    - policy evaluation
+    agent_type:
+    - RL-trained
+    paper_url: https://arxiv.org/abs/2410.01956
+    code_url: https://github.com/lkarstensen/stEVE_training
+    project_url: null
+    dataset_url: null
+    benchmark_url: https://github.com/lkarstensen/stEVE_bench
+    venue: Computers in Biology and Medicine
+    tags:
+    - reinforcement-learning
+    - stEVE
+    - sim-to-real transfer
+    - guidewire navigation
+    summary: Introduces three stEVE navigation benchmarks and tests whether controllers trained in simulation transfer to physical setups with camera and fluoroscopy feedback.
+    featured: false
+
   # Additional papers verified against primary sources (2026-12-22).
   - title: 'Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI'
     year: 2026
