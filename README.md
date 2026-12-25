@@ -892,6 +892,7 @@ Surveys and position papers on medical AI agents, evaluation, safety, and deploy
 ## Related Awesome Lists
 
 - [Awesome Medical AI Papers](https://github.com/Nanboy-Ronan/awesome-medical-ai-papers) - Companion list of medical AI and healthcare AI papers from major CS/AI conferences, organized by conference, year, and topic; complements this list's focus on medical imaging agents, tools, and benchmarks.
+- [Awesome LLM Monitorability](https://github.com/Nanboy-Ronan/awesome-llm-monitorability) - Research on monitoring reasoning, internal activations, and agent behavior for AI safety and trustworthy decision-making.
 - [Awesome-AI-Agents-for-Healthcare](https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare) - Broad curated list of agentic AI for healthcare spanning imaging, EHR, drug discovery, and operations.
 - [Awesome-Medical-LLM-Agent](https://github.com/yczhou001/Awesome-Medical-LLM-Agent) - Tracks the evolution from medical LLMs to single- and multi-agent medical systems.
 - [Awesome-Specialized-Medical-LLMs](https://github.com/FreedomIntelligence/Awesome-Specialized-Medical-LLMs) - Specialized medical LLMs organized by ICD-10 chapter and clinical specialty.
