@@ -19133,5 +19133,497 @@
     ],
     "summary": "Provides 1,905 tasks across 537 cataract surgery videos, each with a clinician-verified sequence of tool calls. Evaluates intermediate actions, final answers, and whether the cited video evidence supports the surgical reasoning.",
     "featured": false
+  },
+  {
+    "title": "Explainable Reinforcement Learning with Continuous Action Control for Automated Prostate Cancer Intensity Modulated Radiotherapy Planning",
+    "year": 2026,
+    "domain": "Radiology",
+    "modality": [
+      "radiotherapy dose"
+    ],
+    "task": [
+      "radiotherapy planning",
+      "parameter optimization"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.43107",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "reinforcement-learning",
+      "prostate cancer",
+      "IMRT",
+      "integrated gradients"
+    ],
+    "summary": "An agent reads dose–volume histograms and chooses both the planning weight to change and the size of the adjustment. Across 245 runs on 49 patients, continuous actions cut the mean step count from 9.3 to 4.3 at the same mean plan score.",
+    "featured": false
+  },
+  {
+    "title": "Planner-Executor Style Multimodal Agentic System to Answer Patient Questions in Lung Cancer Screening CT",
+    "year": 2026,
+    "domain": "Radiology",
+    "modality": [
+      "CT"
+    ],
+    "task": [
+      "visual question answering",
+      "patient communication",
+      "segmentation"
+    ],
+    "agent_type": [
+      "multi-agent",
+      "tool-using"
+    ],
+    "paper_url": "https://doi.org/10.64898/2026.10.02.26364620",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "medRxiv",
+    "tags": [
+      "multi-agent",
+      "lung cancer screening",
+      "physician deferral",
+      "simulated questions"
+    ],
+    "summary": "A planner and executor retrieve CT slices cited in screening reports, visualize anatomy with TotalSegmentator, and defer some questions to a physician. Four physicians reviewed 100 responses to simulated patient questions.",
+    "featured": false
+  },
+  {
+    "title": "A Multi-Agent MLLM Framework for Imaging-Grounded Treatment Recommendation in Acute Ischemic Stroke",
+    "year": 2026,
+    "domain": "Radiology",
+    "modality": [
+      "CT",
+      "CTA",
+      "CT perfusion"
+    ],
+    "task": [
+      "image interpretation",
+      "treatment recommendation"
+    ],
+    "agent_type": [
+      "multi-agent",
+      "RAG"
+    ],
+    "paper_url": "https://doi.org/10.1038/s41746-026-03066-7",
+    "code_url": "https://github.com/lz-code-2844/Stroke-CDSS",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "npj Digital Medicine",
+    "tags": [
+      "multi-agent",
+      "RAG",
+      "stroke",
+      "retrospective evaluation"
+    ],
+    "summary": "Agents combine CT findings, treatment windows, contraindications, and retrieved guidance to recommend stroke treatment. In a retrospective two-center study of 1,658 suspected cases, the imaging agent detected intracranial hemorrhage on noncontrast CT with 49% sensitivity.",
+    "featured": false
+  },
+  {
+    "title": "Actor critic with experience replay-based automatic treatment planning for prostate cancer intensity modulated radiotherapy",
+    "year": 2025,
+    "domain": "Radiology",
+    "modality": [
+      "radiotherapy dose"
+    ],
+    "task": [
+      "radiotherapy planning",
+      "parameter optimization"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/40450383/",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Medical Physics",
+    "tags": [
+      "reinforcement-learning",
+      "prostate cancer",
+      "IMRT",
+      "experience replay"
+    ],
+    "summary": "A reinforcement learning agent chooses among 18 discrete adjustments to prostate radiotherapy plans using dose–volume histograms. The authors trained it on one patient and tested it on more than 300 initial plans from three datasets.",
+    "featured": false
+  },
+  {
+    "title": "PathGrow: Learning from Report Errors for Whole-Slide Pathology Reporting",
+    "year": 2026,
+    "domain": "Pathology",
+    "modality": [
+      "WSI"
+    ],
+    "task": [
+      "report generation",
+      "evidence verification"
+    ],
+    "agent_type": [
+      "tool-using",
+      "self-evolving"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.35774",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "self-improving",
+      "glioma",
+      "TCGA",
+      "error analysis"
+    ],
+    "summary": "PathGrow compares errors in glioma reports with correctly reported cases to revise how it selects slide regions, reads tissue, and calls tools. It checks proposed changes against medical knowledge and tests them on validation cases.",
+    "featured": false
+  },
+  {
+    "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+    "year": 2026,
+    "domain": "Ultrasound",
+    "modality": [
+      "ultrasound"
+    ],
+    "task": [
+      "image acquisition",
+      "probe navigation"
+    ],
+    "agent_type": [
+      "coding-agent",
+      "embodied agent"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.37225",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "robotic ultrasound",
+      "code generation",
+      "force control",
+      "phantom study"
+    ],
+    "summary": "A coding agent writes probe control software from natural-language instructions and uses ultrasound images to choose the next movement. It met the scan criteria in 12 of 15 trials on an abdominal phantom.",
+    "featured": false
+  },
+  {
+    "title": "Autonomous path planning for intercostal robotic ultrasound imaging using reinforcement learning",
+    "year": 2026,
+    "domain": "Ultrasound",
+    "modality": [
+      "CT",
+      "ultrasound"
+    ],
+    "task": [
+      "scan planning",
+      "probe navigation"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/41673226/",
+    "code_url": "https://github.com/yuan-12138/Intercostal-US-RL",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Scientific Reports",
+    "tags": [
+      "reinforcement-learning",
+      "robotic ultrasound",
+      "acoustic shadowing",
+      "simulation"
+    ],
+    "summary": "An agent plans ultrasound paths between ribs to reduce acoustic shadowing. The authors tested path planning in simulations built from held-out CT scans and left robotic execution for future work.",
+    "featured": false
+  },
+  {
+    "title": "Language-Conditioned Behavioral Cloning for Autonomous Endoscope Guidance",
+    "year": 2026,
+    "domain": "Endoscopy",
+    "modality": [
+      "endoscopy"
+    ],
+    "task": [
+      "camera control",
+      "instrument tracking"
+    ],
+    "agent_type": [
+      "imitation learning"
+    ],
+    "paper_url": "https://arxiv.org/abs/2610.41978",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "IROS workshop",
+    "tags": [
+      "behavioral cloning",
+      "language conditioning",
+      "phantom study"
+    ],
+    "summary": "A policy trained on 235 demonstrations combines endoscopic images with a surgeon’s instructions to control six camera behaviors. In phantom tests, it succeeded on every focus, overview, and stop trial but only half the horizon-leveling trials.",
+    "featured": false
+  },
+  {
+    "title": "Autonomous Intelligent Navigation for Flexible Endoscopy Using Monocular Depth Guidance and 3-D Shape Planning",
+    "year": 2023,
+    "domain": "Endoscopy",
+    "modality": [
+      "endoscopy"
+    ],
+    "task": [
+      "robotic navigation",
+      "shape planning"
+    ],
+    "agent_type": [
+      "embodied agent"
+    ],
+    "paper_url": "https://arxiv.org/abs/2302.13219",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "ICRA",
+    "tags": [
+      "visual servoing",
+      "depth estimation",
+      "model predictive control",
+      "phantom study"
+    ],
+    "summary": "A controller steers a flexible endoscope using depth estimates from monocular video and fiber-optic measurements of the scope’s shape. The authors tested navigation in several phantoms.",
+    "featured": false
+  },
+  {
+    "title": "Deep Homography Prediction for Endoscopic Camera Motion Imitation Learning",
+    "year": 2023,
+    "domain": "Endoscopy",
+    "modality": [
+      "surgical video"
+    ],
+    "task": [
+      "camera motion prediction"
+    ],
+    "agent_type": [
+      "imitation learning"
+    ],
+    "paper_url": "https://arxiv.org/abs/2307.12792",
+    "code_url": "https://github.com/RViMLab/MICCAI2023-Camera-Motion-Prediction",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "MICCAI",
+    "tags": [
+      "laparoscopy",
+      "camera control",
+      "homography",
+      "retrospective evaluation"
+    ],
+    "summary": "Learns camera movements from recorded laparoscopic procedures by estimating how the view shifts between frames. The authors evaluated motion prediction on Cholec80, HeiChole, and AutoLaparo videos.",
+    "featured": false
+  },
+  {
+    "title": "Automatic View Planning with Multi-scale Deep Reinforcement Learning Agents",
+    "year": 2018,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "view planning",
+      "standard plane localization"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/1806.03228",
+    "code_url": "https://github.com/amiralansary/rl-medical",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "MICCAI",
+    "tags": [
+      "reinforcement-learning",
+      "brain MRI",
+      "cardiac MRI",
+      "multi-scale search"
+    ],
+    "summary": "A deep Q-learning agent adjusts the angle and position of a plane at successive resolutions to find two standard brain MRI views and the four-chamber view in cardiac MRI.",
+    "featured": false
+  },
+  {
+    "title": "MedSegAgent: A Universal and Scalable Multi-Agent System for Instructive Medical Image Segmentation",
+    "year": 2026,
+    "domain": "Segmentation",
+    "modality": [
+      "CT",
+      "MRI",
+      "PET/CT"
+    ],
+    "task": [
+      "segmentation",
+      "model selection"
+    ],
+    "agent_type": [
+      "multi-agent",
+      "tool-using"
+    ],
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/41880261/",
+    "code_url": "https://github.com/uni-medical/MedSegAgent",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "tags": [
+      "multi-agent",
+      "natural language instructions",
+      "model routing"
+    ],
+    "summary": "Five agents parse a request, filter models by modality, anatomy, and label, then run and combine segmentations. The authors report correct dataset and label selection for 94.27% of queries across a library of 23 datasets.",
+    "featured": false
+  },
+  {
+    "title": "Experience-guided multi-agent interpretable framework for radiology report summarization",
+    "year": 2026,
+    "domain": "Report Generation",
+    "modality": [
+      "radiology reports"
+    ],
+    "task": [
+      "report summarization",
+      "impression generation"
+    ],
+    "agent_type": [
+      "multi-agent",
+      "RAG"
+    ],
+    "paper_url": "https://doi.org/10.1016/j.cmpb.2025.109078",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Computer Methods and Programs in Biomedicine",
+    "tags": [
+      "multi-agent",
+      "RAG",
+      "case retrieval",
+      "MIMIC-CXR"
+    ],
+    "summary": "EMAI agents decide when to consult similar reports or lessons drawn from prior cases to turn findings into an impression. The authors evaluated report summaries on MIMIC-CXR and Open-I.",
+    "featured": false
+  },
+  {
+    "title": "An Auditable Agentic Framework for Medical Imaging Analysis: Iterative Multi-Modal Verification with Immutable Audit Trails",
+    "year": 2026,
+    "domain": "Medical VLM",
+    "modality": [
+      "CXR",
+      "histopathology"
+    ],
+    "task": [
+      "image interpretation",
+      "evidence verification"
+    ],
+    "agent_type": [
+      "multi-agent"
+    ],
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/43120164/",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Journal of Imaging Informatics in Medicine",
+    "tags": [
+      "multi-agent",
+      "uncertainty",
+      "iterative refinement",
+      "audit trails"
+    ],
+    "summary": "Vision agents extract findings from chest radiographs or breast histopathology. A verifier requests revisions to unsupported or contradictory claims and records the evidence for expert review.",
+    "featured": false
+  },
+  {
+    "title": "An agentic, no-code artificial intelligence workflow for developing a thyroid nodule ultrasound malignancy classifier",
+    "year": 2026,
+    "domain": "Workflow Simulation",
+    "modality": [
+      "ultrasound"
+    ],
+    "task": [
+      "model development",
+      "malignancy classification",
+      "calibration"
+    ],
+    "agent_type": [
+      "single-agent"
+    ],
+    "paper_url": "https://doi.org/10.1210/clinem/dgag351",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": "https://huggingface.co/datasets/Johnyquest7/TN5000-thyroid-nodule-classification",
+    "benchmark_url": null,
+    "venue": "The Journal of Clinical Endocrinology & Metabolism",
+    "tags": [
+      "thyroid nodules",
+      "automated machine learning",
+      "external validation"
+    ],
+    "summary": "ML-Intern audited TN5000 ultrasound data, selected and trained a thyroid nodule classifier, and calibrated its predictions. In an external test on 232 nodules, missed cancers clustered among tumors with a follicular growth pattern.",
+    "featured": false
+  },
+  {
+    "title": "Systematic Review: Agentic AI in Neuroradiology: Technical Promise with Limited Clinical Evidence",
+    "year": 2026,
+    "domain": "Survey",
+    "modality": null,
+    "task": [
+      "systematic review"
+    ],
+    "agent_type": null,
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/41629669/",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Journal of Imaging Informatics in Medicine",
+    "tags": [
+      "neuroradiology",
+      "clinical validation",
+      "agent design"
+    ],
+    "summary": "Reviews nine neuroradiology studies and distinguishes systems that coordinate multiple agents from those that rely on a single model. All nine studies came from single centers and lacked external validation.",
+    "featured": false
+  },
+  {
+    "title": "Deep reinforcement learning in medical imaging: A literature review",
+    "year": 2021,
+    "domain": "Survey",
+    "modality": null,
+    "task": [
+      "survey"
+    ],
+    "agent_type": null,
+    "paper_url": "https://doi.org/10.1016/j.media.2021.102193",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Medical Image Analysis",
+    "tags": [
+      "reinforcement-learning",
+      "landmark detection",
+      "image registration",
+      "view planning"
+    ],
+    "summary": "Explains how reinforcement learning agents search for landmarks and lesions, align images, and locate standard views. Also reviews policies for selecting augmentation strategies and network architectures.",
+    "featured": false
   }
 ]
