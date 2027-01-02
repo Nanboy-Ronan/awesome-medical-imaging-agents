@@ -15262,6 +15262,143 @@
     "featured": false
   },
   {
+    "title": "Exploring the robustness of TractOracle methods in RL-based tractography",
+    "year": 2025,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "tractography"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2507.11486",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "reinforcement-learning",
+      "diffusion MRI",
+      "white matter"
+    ],
+    "summary": "Tests four variants of TractOracle-RL across five diffusion MRI datasets, including one that repeatedly filters fiber bundles to refine the reward model.",
+    "featured": false
+  },
+  {
+    "title": "Active Sampling for MRI-based Sequential Decision Making",
+    "year": 2025,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "MRI acquisition",
+      "classification"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2505.04586",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "reinforcement-learning",
+      "k-space sampling",
+      "knee MRI"
+    ],
+    "summary": "A sampling agent changes which knee MRI measurements it collects as the diagnostic task shifts between detecting an ACL sprain and assessing cartilage thickness loss.",
+    "featured": false
+  },
+  {
+    "title": "The MRI Scanner as a Diagnostic: Image-less Active Sampling",
+    "year": 2024,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "MRI acquisition",
+      "classification"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2406.16754",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "MICCAI",
+    "tags": [
+      "reinforcement-learning",
+      "k-space sampling",
+      "knee MRI"
+    ],
+    "summary": "An agent selects k-space samples for each knee scan to detect meniscal tears directly from the measurements without reconstructing an image.",
+    "featured": false
+  },
+  {
+    "title": "TractOracle: towards an anatomically-informed reward function for RL-based tractography",
+    "year": 2024,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "tractography"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2403.17845",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "MICCAI",
+    "tags": [
+      "reinforcement-learning",
+      "diffusion MRI",
+      "white matter"
+    ],
+    "summary": "A classifier scores white matter streamlines to reward the tracking agent during training and stop implausible paths early during tracking.",
+    "featured": false
+  },
+  {
+    "title": "What matters in reinforcement learning for tractography",
+    "year": 2024,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "tractography"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2305.09041",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Medical Image Analysis",
+    "tags": [
+      "reinforcement-learning",
+      "diffusion MRI",
+      "white matter"
+    ],
+    "summary": "Compares about 7,400 trained models to study how the learning algorithm, starting points, input signal, and reward affect white matter tracking.",
+    "featured": false
+  },
+  {
     "title": "Multi-Target Landmark Detection with Incomplete Images via Reinforcement Learning and Shape Prior",
     "year": 2023,
     "domain": "3D Imaging",
@@ -18059,6 +18196,33 @@
     "featured": false
   },
   {
+    "title": "Leveraging rotational equivariance for reinforcement learning in tractography",
+    "year": 2026,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "tractography"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/42579975/",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Medical Image Analysis",
+    "tags": [
+      "reinforcement-learning",
+      "diffusion MRI",
+      "white matter"
+    ],
+    "summary": "The tracking agent rotates its predicted direction with the diffusion MRI input while keeping its action score unchanged. The authors test this behavior on phantom and in vivo data.",
+    "featured": false
+  },
+  {
     "title": "Disentangling Policy Design in Task-Driven MRI Acquisition",
     "year": 2026,
     "domain": "3D Imaging",
@@ -18135,6 +18299,60 @@
       "deformable registration"
     ],
     "summary": "A planner guides an actor that repeatedly warps the moving image to match a reference, with tests on 2D brain MRI and 3D porcine liver CT.",
+    "featured": false
+  },
+  {
+    "title": "Track-to-Learn: A general framework for tractography with deep reinforcement learning",
+    "year": 2021,
+    "domain": "3D Imaging",
+    "modality": [
+      "MRI"
+    ],
+    "task": [
+      "tractography"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/34023562/",
+    "code_url": "https://github.com/scil-vital/TrackToLearn",
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "Medical Image Analysis",
+    "tags": [
+      "reinforcement-learning",
+      "diffusion MRI",
+      "white matter"
+    ],
+    "summary": "An agent traces white matter pathways by following directions estimated from diffusion MRI, using alignment with those directions as its reward.",
+    "featured": false
+  },
+  {
+    "title": "Learning to Scan: A Deep Reinforcement Learning Approach for Personalized Scanning in CT Imaging",
+    "year": 2020,
+    "domain": "3D Imaging",
+    "modality": [
+      "CT"
+    ],
+    "task": [
+      "CT acquisition"
+    ],
+    "agent_type": [
+      "RL-trained"
+    ],
+    "paper_url": "https://arxiv.org/abs/2006.02420",
+    "code_url": null,
+    "project_url": null,
+    "dataset_url": null,
+    "benchmark_url": null,
+    "venue": "arXiv",
+    "tags": [
+      "reinforcement-learning",
+      "angle selection",
+      "dose allocation"
+    ],
+    "summary": "An agent selects projection angles and allocates a limited radiation dose across them for each subject. The authors test the learned policy with several CT reconstruction algorithms.",
     "featured": false
   },
   {

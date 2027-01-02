@@ -11,7 +11,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Agent Mechanisms](#agent-mechanisms)
   - [RAG and Retrieval (77)](#rag-and-retrieval-77)
   - [Multi-Agent Collaboration (200)](#multi-agent-collaboration-200)
-  - [Reinforcement Learning (95)](#reinforcement-learning-95)
+  - [Reinforcement Learning (103)](#reinforcement-learning-103)
   - [Human-in-the-Loop (43)](#human-in-the-loop-43)
   - [Self-Evolving and Self-Improving Agents (44)](#self-evolving-and-self-improving-agents-44)
 - [Trustworthiness](#trustworthiness)
@@ -305,7 +305,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Multitask radiological modality invariant landmark localization using deep reinforcement learning](https://proceedings.mlr.press/v121/parekh20a.html) — MIDL 2020 (2020) · *3D Imaging Agents*
 - [Multiple Landmark Detection using Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1907.00318) — MICCAI 2019 (2019) · *3D Imaging Agents*
 
-### Reinforcement Learning (95)
+### Reinforcement Learning (103)
 
 - [Anatomical Landmark-Guided Deep Reinforcement Learning for Autonomous Gastric Navigation](https://arxiv.org/abs/2605.08269) — arXiv (2026) · *Endoscopy Agents*
 - [Reinforcement Learning for Follow-the-Leader Robotic Endoscopic Navigation via Synthetic Data](https://arxiv.org/abs/2601.02798) — arXiv (2026) · *Endoscopy Agents*
@@ -347,6 +347,7 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Reinforcing intra-operative tumour localisation with weak supervision from pre-operative appearances](https://arxiv.org/abs/2610.31253) — arXiv (2026) · *3D Imaging Agents*
 - [Interleaving anatomical inspection and diagnostic reasoning for explainable radiology report generation](https://arxiv.org/abs/2611.14018) — arXiv (2026) · *Report Generation Agents*
 - [Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599) — arXiv (2026) · *Pathology Agents*
+- [Leveraging rotational equivariance for reinforcement learning in tractography](https://pubmed.ncbi.nlm.nih.gov/42579975/) — Medical Image Analysis (2026) · *3D Imaging Agents*
 - [Disentangling Policy Design in Task-Driven MRI Acquisition](https://arxiv.org/abs/2611.37548) — arXiv (2026) · *3D Imaging Agents*
 - [MASC: Metal-Aware Sampling and Correction via Reinforcement Learning for Accelerated MRI](https://proceedings.mlr.press/v315/lu26a.html) — MIDL (2026) · *3D Imaging Agents*
 - [Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration](https://arxiv.org/abs/2612.24837) — arXiv (2026) · *Pathology Agents*
@@ -374,11 +375,16 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [DoctorAgent-RL: A Multi-Agent Collaborative Reinforcement Learning System for Multi-Turn Clinical Dialogue](https://arxiv.org/abs/2505.19630) — arXiv (2025) · *Clinical Reasoning Agents*
 - [EndoVLA: Dual-Phase Vision-Language-Action Model for Autonomous Tracking in Endoscopy](https://arxiv.org/abs/2505.15206) — CoRL 2025 (2025) · *Endoscopy Agents*
 - [AgentPolyp: Accurate Polyp Segmentation via Image Enhancement Agent](https://arxiv.org/abs/2504.10978) — arXiv (2025) · *Endoscopy Agents*
+- [Exploring the robustness of TractOracle methods in RL-based tractography](https://arxiv.org/abs/2507.11486) — arXiv (2025) · *3D Imaging Agents*
+- [Active Sampling for MRI-based Sequential Decision Making](https://arxiv.org/abs/2505.04586) — arXiv (2025) · *3D Imaging Agents*
 - [Safe Navigation for Robotic Digestive Endoscopy via Human Intervention-based Reinforcement Learning](https://arxiv.org/abs/2409.15688) — Expert Systems with Applications (2025) · *Endoscopy Agents*
 - [Learning-Based Autonomous Navigation, Benchmark Environments and Simulation Framework for Endovascular Interventions](https://arxiv.org/abs/2410.01956) — Computers in Biology and Medicine (2025) · *Benchmarks*
 - [Actor critic with experience replay-based automatic treatment planning for prostate cancer intensity modulated radiotherapy](https://pubmed.ncbi.nlm.nih.gov/40450383/) — Medical Physics (2025) · *Radiology Agents*
 - [HistoGym: A Reinforcement Learning Environment for Histopathological Image Analysis](https://arxiv.org/abs/2408.08847) — arXiv (2024) · *Benchmarks*
 - [Optimizing Efficiency and Effectiveness in Sequential Prompt Strategy for SAM using Reinforcement Learning](https://papers.miccai.org/miccai-2024/579-Paper1442.html) — MICCAI 2024 (2024) · *Segmentation Agents*
+- [The MRI Scanner as a Diagnostic: Image-less Active Sampling](https://arxiv.org/abs/2406.16754) — MICCAI (2024) · *3D Imaging Agents*
+- [TractOracle: towards an anatomically-informed reward function for RL-based tractography](https://arxiv.org/abs/2403.17845) — MICCAI (2024) · *3D Imaging Agents*
+- [What matters in reinforcement learning for tractography](https://arxiv.org/abs/2305.09041) — Medical Image Analysis (2024) · *3D Imaging Agents*
 - [BronchoCopilot: Towards Autonomous Robotic Bronchoscopy via Multimodal Reinforcement Learning](https://arxiv.org/abs/2403.01483) — IROS (2024) · *Endoscopy Agents*
 - [Multi-Target Landmark Detection with Incomplete Images via Reinforcement Learning and Shape Prior](https://arxiv.org/abs/2301.05392) — arXiv (2023) · *3D Imaging Agents*
 - [RLogist: Fast Observation Strategy on Whole-slide Images with Deep Reinforcement Learning](https://arxiv.org/abs/2212.01737) — AAAI (2023) · *Pathology Agents*
@@ -390,12 +396,14 @@ Entries combine explicit metadata tags with keyword matches. Treat matches as di
 - [Automatic Detection of the Retina in Optical Coherence Tomography using Deep Q Learning](https://eurasip.org/Proceedings/Eusipco/Eusipco2022/pdfs/0001333.pdf) — EUSIPCO (2022) · *Ophthalmology Agents*
 - [Colonoscopy Navigation using End-to-End Deep Visuomotor Control: A User Study](https://arxiv.org/abs/2206.15086) — IROS (2022) · *Endoscopy Agents*
 - [Agent with Warm Start and Adaptive Dynamic Termination for Plane Localization in 3D Ultrasound](https://arxiv.org/abs/2103.14502) — IEEE Transactions on Medical Imaging (2021) · *Ultrasound Agents*
+- [Track-to-Learn: A general framework for tractography with deep reinforcement learning](https://pubmed.ncbi.nlm.nih.gov/34023562/) — Medical Image Analysis (2021) · *3D Imaging Agents*
 - [Autonomous Navigation of an Ultrasound Probe Towards Standard Scan Planes with Deep Reinforcement Learning](https://arxiv.org/abs/2103.00718) — ICRA (2021) · *Ultrasound Agents*
 - [Boundary-Aware Supervoxel-Level Iteratively Refined Interactive 3D Image Segmentation With Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2303.10692) — IEEE Transactions on Medical Imaging (2021) · *Segmentation Agents*
 - [Deep reinforcement learning in medical imaging: A literature review](https://doi.org/10.1016/j.media.2021.102193) — Medical Image Analysis (2021) · *Surveys*
 - [Iteratively-Refined Interactive 3D Medical Image Segmentation with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1911.10334) — CVPR (2020) · *Segmentation Agents*
 - [Communicative Reinforcement Learning Agents for Landmark Detection in Brain Images](https://arxiv.org/abs/2008.08055) — MICCAI 2020 MLCN workshop (2020) · *3D Imaging Agents*
 - [Multitask radiological modality invariant landmark localization using deep reinforcement learning](https://proceedings.mlr.press/v121/parekh20a.html) — MIDL 2020 (2020) · *3D Imaging Agents*
+- [Learning to Scan: A Deep Reinforcement Learning Approach for Personalized Scanning in CT Imaging](https://arxiv.org/abs/2006.02420) — arXiv (2020) · *3D Imaging Agents*
 - [Active MR k-space Sampling with Reinforcement Learning](https://arxiv.org/abs/2007.10469) — MICCAI (2020) · *3D Imaging Agents*
 - [Selecting Regions of Interest in Large Multi-Scale Images for Cancer Pathology](https://arxiv.org/abs/2007.01866) — arXiv (2020) · *Pathology Agents*
 - [Multiple Landmark Detection using Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1907.00318) — MICCAI 2019 (2019) · *3D Imaging Agents*
